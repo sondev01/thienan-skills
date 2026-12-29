@@ -4,7 +4,7 @@ Tệp do `tools/cap_nhat.py` tạo, không sửa tay.
 
 ## Ban Giám đốc
 
-Gói `thienan-ban-giam-doc`, phiên bản 0.1.0
+Gói `thienan-ban-giam-doc`, phiên bản 0.1.1
 
 | Skill | Dùng khi |
 |---|---|
@@ -14,7 +14,7 @@ Gói `thienan-ban-giam-doc`, phiên bản 0.1.0
 
 ## Ban Trợ lý, Thư ký
 
-Gói `thienan-tro-ly-thu-ky`, phiên bản 0.1.0
+Gói `thienan-tro-ly-thu-ky`, phiên bản 0.1.1
 
 | Skill | Dùng khi |
 |---|---|
@@ -29,7 +29,7 @@ Gói `thienan-tro-ly-thu-ky`, phiên bản 0.1.0
 
 ## Phòng Hành chính Nhân sự
 
-Gói `thienan-hanh-chinh-nhan-su`, phiên bản 0.1.0
+Gói `thienan-hanh-chinh-nhan-su`, phiên bản 0.1.1
 
 | Skill | Dùng khi |
 |---|---|
@@ -50,7 +50,7 @@ Gói `thienan-hanh-chinh-nhan-su`, phiên bản 0.1.0
 
 ## Phòng Pháp chế
 
-Gói `thienan-phap-che`, phiên bản 0.1.0
+Gói `thienan-phap-che`, phiên bản 0.1.1
 
 | Skill | Dùng khi |
 |---|---|
@@ -61,7 +61,7 @@ Gói `thienan-phap-che`, phiên bản 0.1.0
 
 ## Phòng Kế toán
 
-Gói `thienan-ke-toan`, phiên bản 0.1.0
+Gói `thienan-ke-toan`, phiên bản 0.1.1
 
 | Skill | Dùng khi |
 |---|---|
@@ -73,7 +73,7 @@ Gói `thienan-ke-toan`, phiên bản 0.1.0
 
 ## Phòng Tài chính
 
-Gói `thienan-tai-chinh`, phiên bản 0.1.0
+Gói `thienan-tai-chinh`, phiên bản 0.1.1
 
 | Skill | Dùng khi |
 |---|---|
@@ -84,7 +84,7 @@ Gói `thienan-tai-chinh`, phiên bản 0.1.0
 
 ## Phòng Đầu tư
 
-Gói `thienan-dau-tu`, phiên bản 0.1.0
+Gói `thienan-dau-tu`, phiên bản 0.1.1
 
 | Skill | Dùng khi |
 |---|---|
@@ -95,7 +95,7 @@ Gói `thienan-dau-tu`, phiên bản 0.1.0
 
 ## Phòng Quản lý Đất đai
 
-Gói `thienan-quan-ly-dat-dai`, phiên bản 0.1.0
+Gói `thienan-quan-ly-dat-dai`, phiên bản 0.1.1
 
 | Skill | Dùng khi |
 |---|---|
@@ -106,7 +106,7 @@ Gói `thienan-quan-ly-dat-dai`, phiên bản 0.1.0
 
 ## Phòng Kinh doanh Bất động sản
 
-Gói `thienan-kinh-doanh-bds`, phiên bản 0.1.0
+Gói `thienan-kinh-doanh-bds`, phiên bản 0.1.1
 
 | Skill | Dùng khi |
 |---|---|
@@ -121,7 +121,7 @@ Gói `thienan-kinh-doanh-bds`, phiên bản 0.1.0
 
 ## Ban vận hành CCN
 
-Gói `thienan-van-hanh-ccn`, phiên bản 0.1.0
+Gói `thienan-van-hanh-ccn`, phiên bản 0.1.1
 
 | Skill | Dùng khi |
 |---|---|
@@ -134,7 +134,7 @@ Gói `thienan-van-hanh-ccn`, phiên bản 0.1.0
 
 ## Phòng Kế hoạch Kỹ thuật
 
-Gói `thienan-ke-hoach-ky-thuat`, phiên bản 0.1.0
+Gói `thienan-ke-hoach-ky-thuat`, phiên bản 0.1.1
 
 | Skill | Dùng khi |
 |---|---|
@@ -155,7 +155,7 @@ Gói `thienan-ke-hoach-ky-thuat`, phiên bản 0.1.0
 
 ## Phòng Quản lý Thiết kế
 
-Gói `thienan-quan-ly-thiet-ke`, phiên bản 0.1.0
+Gói `thienan-quan-ly-thiet-ke`, phiên bản 0.1.1
 
 | Skill | Dùng khi |
 |---|---|
@@ -167,7 +167,7 @@ Gói `thienan-quan-ly-thiet-ke`, phiên bản 0.1.0
 
 ## Phòng Thiết kế (Norvis)
 
-Gói `thienan-thiet-ke-norvis`, phiên bản 0.1.0
+Gói `thienan-thiet-ke-norvis`, phiên bản 0.1.1
 
 | Skill | Dùng khi |
 |---|---|
@@ -177,7 +177,7 @@ Gói `thienan-thiet-ke-norvis`, phiên bản 0.1.0
 
 ## Phòng Vật tư số 1
 
-Gói `thienan-vat-tu-1`, phiên bản 0.1.0
+Gói `thienan-vat-tu-1`, phiên bản 0.1.1
 
 | Skill | Dùng khi |
 |---|---|
@@ -189,7 +189,7 @@ Gói `thienan-vat-tu-1`, phiên bản 0.1.0
 
 ## Phòng Vật tư số 2
 
-Gói `thienan-vat-tu-2`, phiên bản 0.1.0
+Gói `thienan-vat-tu-2`, phiên bản 0.1.1
 
 | Skill | Dùng khi |
 |---|---|
@@ -203,7 +203,7 @@ Gói `thienan-vat-tu-2`, phiên bản 0.1.0
 
 ## Bộ phận Văn phòng dự án
 
-Gói `thienan-van-phong-du-an`, phiên bản 0.1.0
+Gói `thienan-van-phong-du-an`, phiên bản 0.1.1
 
 | Skill | Dùng khi |
 |---|---|
@@ -215,7 +215,7 @@ Gói `thienan-van-phong-du-an`, phiên bản 0.1.0
 
 ## Phòng Quản lý Dự án
 
-Gói `thienan-quan-ly-du-an`, phiên bản 0.1.0
+Gói `thienan-quan-ly-du-an`, phiên bản 0.1.1
 
 | Skill | Dùng khi |
 |---|---|
@@ -226,7 +226,7 @@ Gói `thienan-quan-ly-du-an`, phiên bản 0.1.0
 
 ## Phòng Quản lý dự án số 1
 
-Gói `thienan-quan-ly-du-an-so-1`, phiên bản 0.1.0
+Gói `thienan-quan-ly-du-an-so-1`, phiên bản 0.1.1
 
 | Skill | Dùng khi |
 |---|---|
@@ -235,7 +235,7 @@ Gói `thienan-quan-ly-du-an-so-1`, phiên bản 0.1.0
 
 ## Đoàn Tư vấn Giám sát
 
-Gói `thienan-tu-van-giam-sat`, phiên bản 0.1.0
+Gói `thienan-tu-van-giam-sat`, phiên bản 0.1.1
 
 | Skill | Dùng khi |
 |---|---|
@@ -246,7 +246,7 @@ Gói `thienan-tu-van-giam-sat`, phiên bản 0.1.0
 
 ## Đoàn Tư vấn Quản lý dự án
 
-Gói `thienan-tu-van-qlda`, phiên bản 0.1.0
+Gói `thienan-tu-van-qlda`, phiên bản 0.1.1
 
 | Skill | Dùng khi |
 |---|---|
@@ -259,7 +259,7 @@ Gói `thienan-tu-van-qlda`, phiên bản 0.1.0
 
 ## Ban Điều hành dự án Dân dụng và Công nghiệp
 
-Gói `thienan-dan-dung-cong-nghiep`, phiên bản 0.1.0
+Gói `thienan-dan-dung-cong-nghiep`, phiên bản 0.1.1
 
 | Skill | Dùng khi |
 |---|---|
@@ -280,7 +280,7 @@ Gói `thienan-dan-dung-cong-nghiep`, phiên bản 0.1.0
 
 ## Ban Điều hành Dự án Hạ tầng giao thông
 
-Gói `thienan-ha-tang-giao-thong`, phiên bản 0.1.0
+Gói `thienan-ha-tang-giao-thong`, phiên bản 0.1.1
 
 | Skill | Dùng khi |
 |---|---|
@@ -296,7 +296,7 @@ Gói `thienan-ha-tang-giao-thong`, phiên bản 0.1.0
 
 ## Phòng An ninh và An toàn
 
-Gói `thienan-an-ninh-an-toan`, phiên bản 0.1.0
+Gói `thienan-an-ninh-an-toan`, phiên bản 0.1.1
 
 | Skill | Dùng khi |
 |---|---|
