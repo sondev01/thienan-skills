@@ -45,6 +45,12 @@ Mỗi người chỉ nên cài 1–2 gói. Cài cả 23 gói thì Claude phải 
 
 Tra theo việc cần làm: [DANH-MUC.md](DANH-MUC.md).
 
+Rà soát theo vị trí và nghiệp vụ
+
+- [Ma trận vị trí, skill và tình huống kiểm thử](ra-soat/MA-TRAN-VI-TRI.md)
+- [Kế hoạch xác nhận nghiệp vụ với từng phòng](ra-soat/KE-HOACH-XAC-NHAN.md)
+- Kiểm tra ma trận bằng `node tools/ra_soat_skill.mjs --kiem`. Sau khi cập nhật bản phát hành, tạo lại bằng `node tools/ra_soat_skill.mjs --ghi`.
+
 ## Cách tổ chức
 
 - **Repo từng phòng là bản gốc.** Trưởng phòng duyệt nội dung, góp ý và sổ kiểm thử nằm ở đó.

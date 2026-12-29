@@ -1,0 +1,8 @@
+{
+  "thienan-vat-tu-2/6": { "label": "Kiểm soát hàng hóa", "skill": "thienan-kiem-soat-hang-hoa" },
+  "thienan-vat-tu-2/7": { "label": "Kiểm soát hàng hóa", "skill": "thienan-kiem-soat-hang-hoa" },
+  "thienan-vat-tu-2/8": { "label": "Quản lý thiết bị", "skill": "thienan-quan-ly-thiet-bi" },
+  "thienan-vat-tu-2/9": { "label": "Trưởng phòng", "skill": "thienan-truong-phong-vat-tu-2" },
+  "thienan-vat-tu-2/10": { "label": "Trưởng phòng", "skill": "thienan-truong-phong-vat-tu-2" },
+  "thienan-vat-tu-2/11": { "label": "Góp ý", "skill": "thienan-gop-y-vat-tu-2" }
+}
