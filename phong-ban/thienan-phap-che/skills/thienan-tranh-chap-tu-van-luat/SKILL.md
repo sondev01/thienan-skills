@@ -45,15 +45,30 @@ Khi người dùng có số liệu, lập tệp CSV đúng cột rồi chạy c�
 
 ```text
 python scripts/tuoi_no.py phai_thu.csv --ngay 2027-01-04 -o tuoi_no.xlsx
-Cột: khach, chung_tu, han, so_tien
+Cột: khach, chung_tu, han, so_tien   (tùy chọn: da_tra, được trừ vào so_tien). Tiền khách ứng trước không tự bù trừ.
 ```
 
 **Theo dõi hạn hồ sơ, hợp đồng, giấy phép, văn bản, công nợ: việc quá hạn và sắp đến hạn xếp trước** (`scripts/theo_doi_han.py`)
 
 ```text
 python scripts/theo_doi_han.py ho_so.csv --ngay 2027-01-11 --truoc 15 -o theo_doi_han.xlsx
-Cột: ma, noi_dung, nguoi, han, trang_thai (chua/dang/cho_ben_ngoai/xong)   (tùy chọn: nhom, vuong_mac, buoc_tiep)
+Cột: ma, noi_dung, nguoi, han, trang_thai (chua/dang/cho_ben_ngoai/xong/con_han)
+Tùy chọn: nhom, vuong_mac, buoc_tiep
+          muc_do     nguy_hiem (nguy hiểm tính mạng: luôn xếp đầu), cao (hạn tòa, thuế, bảo lãnh...), thuong
+          bao_truoc  số ngày phải làm trước hạn (nộp gia hạn, báo chấm dứt): công cụ xếp theo hạn trừ số ngày này
+          can_truoc  ngày công việc cần kết quả; hạn muộn hơn ngày này thì báo và xếp theo ngày sớm hơn
+          phu_thuoc  mã việc phải xong trước; hạn sớm hơn việc đó thì báo sai trình tự
+con_han = giấy tờ còn hiệu lực, chỉ theo dõi. Ngày làm việc phải đổi ra ngày cụ thể trước khi nhập.
 han để trống: đưa vào danh sách chưa có hạn, không tự đặt hạn.
+```
+
+**Tính hạn thanh toán, số ngày chậm, lãi và mốc được tạm dừng theo điều khoản hợp đồng** (`scripts/cham_thanh_toan.py`)
+
+```text
+python scripts/cham_thanh_toan.py --nop 2026-11-02 --han-ngay 20 --so-tien 3850000000 --lai-ngay 0.03 \
+    --den 2026-12-29 --nghi 2026-11-24 --dung-sau 45 --bao-truoc 10
+--han-ngay tính theo ngày LÀM VIỆC; hợp đồng ghi ngày lịch hoặc chỉ ghi "ngày" thì thêm --ngay-lich. Không rõ thì tính cả hai và nêu.
+Ngày nộp không tính vào hạn. Ngày chậm đầu tiên là ngày liền sau hạn.
 ```
 
 ## Bàn giao

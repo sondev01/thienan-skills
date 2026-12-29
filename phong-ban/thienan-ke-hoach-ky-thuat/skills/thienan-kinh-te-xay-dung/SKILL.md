@@ -39,7 +39,7 @@ Khi người dùng có số liệu, lập tệp CSV đúng cột rồi chạy c�
 
 ```text
 python scripts/tong_hop_du_toan.py cong_tac.csv --chi-phi-chung 7.3 --ty-le-tt 2.5 --thu-nhap 5.5 \
-    --vat 8 --nha-tam 1.1 -o du_toan.xlsx
+    --vat 10 --nha-tam 1.1 -o du_toan.xlsx
 (các con số trên chỉ minh họa cú pháp)
 
 Cột: ma, cong_tac, dvt, khoi_luong, vl, nc, m   (vl/nc/m là ĐƠN GIÁ cho 1 đơn vị, đồng)

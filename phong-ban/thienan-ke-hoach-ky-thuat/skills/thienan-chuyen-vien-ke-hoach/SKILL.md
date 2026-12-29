@@ -34,7 +34,8 @@ Khi người dùng có số liệu, lập tệp CSV đúng cột rồi chạy c�
 **Tính tiến độ theo phương pháp đường găng (CPM), xuất Excel có sơ đồ ngang** (`scripts/tien_do_cpm.py`)
 
 ```text
-python scripts/tien_do_cpm.py cong_viec.csv --bat-dau 2027-01-04 --ngay-tuan 6 --nghi le.txt -o tien_do.xlsx
+python scripts/tien_do_cpm.py cong_viec.csv --bat-dau 2027-01-04 --ngay-tuan 6 --nghi le.txt --han 2027-06-30 --toi-da-nguoi 40 -o tien_do.xlsx
+--han: ngày hoàn thành theo hợp đồng, công cụ báo trễ, số ngày phải rút, ngày khởi công muộn nhất. --toi-da-nguoi: báo các ngày vượt số người.
 Cột: ma, ten, thoi_gian, truoc   (tùy chọn: nhan_cong)
   thoi_gian: số ngày LÀM VIỆC; 0 là mốc.
   truoc: các việc đi trước, cách nhau dấu chấm phẩy: A;B FS+2;C SS+3;D FF-1  (mặc định FS)

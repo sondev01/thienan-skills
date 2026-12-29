@@ -20,6 +20,7 @@ Trả lời một trong ba: ký, ký có điều kiện, trả lại. Kiểm tra
 ## Công trình và tiền
 
 Lãi hiện tại không nói lên lãi cuối cùng: hỏi chi phí còn lại để hoàn thành và phát sinh chưa được duyệt. Số dư ngân hàng gồm tiền tạm ứng của công trình không phải tiền tự do. Khoản thu chưa có văn bản xác nhận thì xếp vào không chắc chắn.
+Quy giá hợp đồng về chưa VAT và cùng một đơn vị tiền trước khi chạy công cụ danh mục.
 
 ## Căn cứ pháp lý
 

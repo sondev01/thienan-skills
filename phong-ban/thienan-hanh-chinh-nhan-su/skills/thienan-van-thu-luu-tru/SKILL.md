@@ -20,6 +20,11 @@ Kiểm tra người ký, căn cứ, số tiền, tên nơi nhận, phụ lục. 
 ## Lưu trữ
 
 Tên tệp: năm-tháng-ngày, loại, số, trích yếu. Thời hạn lưu theo quy định từng loại hồ sơ; tra trước khi trả lời. Hủy hồ sơ phải có danh mục, hội đồng hoặc người duyệt; hồ sơ đang tranh chấp, thanh tra không được hủy.
+Tài liệu kế toán (*): ít nhất 5 năm nếu không trực tiếp ghi sổ, ít nhất 10 năm với chứng từ ghi sổ, sổ và báo cáo tài chính, vĩnh viễn với tài liệu quan trọng (Nghị định 174/2016/NĐ-CP). (*) chưa đối chiếu bản hiện hành.
+
+## Tính hạn
+
+"N ngày làm việc": đếm từ ngày sau ngày nhận, bỏ thứ bảy, chủ nhật, lễ rồi mới nhập ngày vào công cụ. "Trước ngày X" thì nhắc hạn an toàn là ngày làm việc liền trước.
 
 ## Công cụ Excel
 
@@ -29,7 +34,13 @@ Khi người dùng có số liệu, lập tệp CSV đúng cột rồi chạy c�
 
 ```text
 python scripts/theo_doi_han.py ho_so.csv --ngay 2027-01-11 --truoc 15 -o theo_doi_han.xlsx
-Cột: ma, noi_dung, nguoi, han, trang_thai (chua/dang/cho_ben_ngoai/xong)   (tùy chọn: nhom, vuong_mac, buoc_tiep)
+Cột: ma, noi_dung, nguoi, han, trang_thai (chua/dang/cho_ben_ngoai/xong/con_han)
+Tùy chọn: nhom, vuong_mac, buoc_tiep
+          muc_do     nguy_hiem (nguy hiểm tính mạng: luôn xếp đầu), cao (hạn tòa, thuế, bảo lãnh...), thuong
+          bao_truoc  số ngày phải làm trước hạn (nộp gia hạn, báo chấm dứt): công cụ xếp theo hạn trừ số ngày này
+          can_truoc  ngày công việc cần kết quả; hạn muộn hơn ngày này thì báo và xếp theo ngày sớm hơn
+          phu_thuoc  mã việc phải xong trước; hạn sớm hơn việc đó thì báo sai trình tự
+con_han = giấy tờ còn hiệu lực, chỉ theo dõi. Ngày làm việc phải đổi ra ngày cụ thể trước khi nhập.
 han để trống: đưa vào danh sách chưa có hạn, không tự đặt hạn.
 ```
 

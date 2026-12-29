@@ -20,10 +20,15 @@ Chia theo khu vực và tần suất: nhiều lần trong ngày, hằng ngày, h
 ## An toàn hóa chất
 
 Không trộn nước tẩy có clo với chất tẩy bồn cầu có axit, giấm hoặc amoniac: sinh khí độc. Đeo găng, mở cửa, đọc nhãn, giữ chai gốc, không đựng hóa chất vào chai nước uống. Dính mắt hoặc khó thở: ra chỗ thoáng, rửa nhiều nước, đi cơ sở y tế.
+Nước Javel pha bằng nước nguội theo nhãn, dùng trong ngày, dán nhãn; không pha nước nóng, không dùng cho inox, nhôm.
 
 ## Vật tư
 
 Dự trù theo mức dùng thật từng tháng. Thấy giấy tờ bỏ quên thì giao văn thư, không vứt.
+
+## Chuẩn bị phòng họp
+
+Hỏi giờ, số người, phòng, nước uống. Chưa có thì đưa checklist không quá 10 dòng; không tự ghi số người.
 
 ## Bàn giao
 

@@ -4,7 +4,7 @@ Tệp do `tools/cap_nhat.py` tạo, không sửa tay.
 
 ## Ban Giám đốc
 
-Gói `thienan-ban-giam-doc`, phiên bản 0.1.1
+Gói `thienan-ban-giam-doc`, phiên bản 0.1.2
 
 | Skill | Dùng khi |
 |---|---|
@@ -14,7 +14,7 @@ Gói `thienan-ban-giam-doc`, phiên bản 0.1.1
 
 ## Ban Trợ lý, Thư ký
 
-Gói `thienan-tro-ly-thu-ky`, phiên bản 0.1.1
+Gói `thienan-tro-ly-thu-ky`, phiên bản 0.1.2
 
 | Skill | Dùng khi |
 |---|---|
@@ -29,7 +29,7 @@ Gói `thienan-tro-ly-thu-ky`, phiên bản 0.1.1
 
 ## Phòng Hành chính Nhân sự
 
-Gói `thienan-hanh-chinh-nhan-su`, phiên bản 0.1.1
+Gói `thienan-hanh-chinh-nhan-su`, phiên bản 0.1.2
 
 | Skill | Dùng khi |
 |---|---|
@@ -50,7 +50,7 @@ Gói `thienan-hanh-chinh-nhan-su`, phiên bản 0.1.1
 
 ## Phòng Pháp chế
 
-Gói `thienan-phap-che`, phiên bản 0.1.1
+Gói `thienan-phap-che`, phiên bản 0.1.2
 
 | Skill | Dùng khi |
 |---|---|
@@ -61,19 +61,19 @@ Gói `thienan-phap-che`, phiên bản 0.1.1
 
 ## Phòng Kế toán
 
-Gói `thienan-ke-toan`, phiên bản 0.1.1
+Gói `thienan-ke-toan`, phiên bản 0.1.2
 
 | Skill | Dùng khi |
 |---|---|
 | `thienan-gop-y-ke-toan` | người dùng nói ghi góp ý, câu trả lời sai rồi, phòng mình không làm như vậy, lần sau nhớ làm thế này, làm theo mẫu của tôi, hoặc đồng ý ghi góp ý sau khi sửa kết quả |
 | `thienan-ke-toan-cong-trinh` | nhắc đến chi phí công trình, tạm ứng công trường, bảng chấm công công nhật, thanh toán tổ đội, vật tư công trình, chi phí vượt dự toán |
 | `thienan-ke-toan-tong-hop` | nhắc đến định khoản, đối chiếu công nợ, chi phí dở dang, tờ khai thuế, khấu trừ thuế, lập báo cáo tài chính, chênh lệch sổ |
-| `thienan-ke-toan-truong` | nhắc đến khóa sổ, báo cáo tài chính, quyết toán thuế, thanh tra thuế, giao dịch nội bộ, bút toán điều chỉnh, kiểm toán hỏi |
+| `thienan-ke-toan-truong` | nhắc đến khóa sổ, báo cáo tài chính, quyết toán thuế, thanh tra thuế, giao dịch nội bộ, bút toán điều chỉnh, kiểm toán hỏi, so thực hiện với ngân sách, kế hoạch |
 | `thienan-ke-toan-vien` | nhắc đến đề nghị thanh toán, hóa đơn đầu vào, hoàn ứng, phiếu chi, sao kê ngân hàng, đối chiếu công nợ, hóa đơn sai sót |
 
 ## Phòng Tài chính
 
-Gói `thienan-tai-chinh`, phiên bản 0.1.1
+Gói `thienan-tai-chinh`, phiên bản 0.1.2
 
 | Skill | Dùng khi |
 |---|---|
@@ -84,7 +84,7 @@ Gói `thienan-tai-chinh`, phiên bản 0.1.1
 
 ## Phòng Đầu tư
 
-Gói `thienan-dau-tu`, phiên bản 0.1.1
+Gói `thienan-dau-tu`, phiên bản 0.1.2
 
 | Skill | Dùng khi |
 |---|---|
@@ -95,7 +95,7 @@ Gói `thienan-dau-tu`, phiên bản 0.1.1
 
 ## Phòng Quản lý Đất đai
 
-Gói `thienan-quan-ly-dat-dai`, phiên bản 0.1.1
+Gói `thienan-quan-ly-dat-dai`, phiên bản 0.1.2
 
 | Skill | Dùng khi |
 |---|---|
@@ -106,7 +106,7 @@ Gói `thienan-quan-ly-dat-dai`, phiên bản 0.1.1
 
 ## Phòng Kinh doanh Bất động sản
 
-Gói `thienan-kinh-doanh-bds`, phiên bản 0.1.1
+Gói `thienan-kinh-doanh-bds`, phiên bản 0.1.2
 
 | Skill | Dùng khi |
 |---|---|
@@ -121,7 +121,7 @@ Gói `thienan-kinh-doanh-bds`, phiên bản 0.1.1
 
 ## Ban vận hành CCN
 
-Gói `thienan-van-hanh-ccn`, phiên bản 0.1.1
+Gói `thienan-van-hanh-ccn`, phiên bản 0.1.2
 
 | Skill | Dùng khi |
 |---|---|
@@ -134,7 +134,7 @@ Gói `thienan-van-hanh-ccn`, phiên bản 0.1.1
 
 ## Phòng Kế hoạch Kỹ thuật
 
-Gói `thienan-ke-hoach-ky-thuat`, phiên bản 0.1.1
+Gói `thienan-ke-hoach-ky-thuat`, phiên bản 0.1.2
 
 | Skill | Dùng khi |
 |---|---|
@@ -155,7 +155,7 @@ Gói `thienan-ke-hoach-ky-thuat`, phiên bản 0.1.1
 
 ## Phòng Quản lý Thiết kế
 
-Gói `thienan-quan-ly-thiet-ke`, phiên bản 0.1.1
+Gói `thienan-quan-ly-thiet-ke`, phiên bản 0.1.2
 
 | Skill | Dùng khi |
 |---|---|
@@ -167,7 +167,7 @@ Gói `thienan-quan-ly-thiet-ke`, phiên bản 0.1.1
 
 ## Phòng Thiết kế (Norvis)
 
-Gói `thienan-thiet-ke-norvis`, phiên bản 0.1.1
+Gói `thienan-thiet-ke-norvis`, phiên bản 0.1.2
 
 | Skill | Dùng khi |
 |---|---|
@@ -177,7 +177,7 @@ Gói `thienan-thiet-ke-norvis`, phiên bản 0.1.1
 
 ## Phòng Vật tư số 1
 
-Gói `thienan-vat-tu-1`, phiên bản 0.1.1
+Gói `thienan-vat-tu-1`, phiên bản 0.1.2
 
 | Skill | Dùng khi |
 |---|---|
@@ -189,7 +189,7 @@ Gói `thienan-vat-tu-1`, phiên bản 0.1.1
 
 ## Phòng Vật tư số 2
 
-Gói `thienan-vat-tu-2`, phiên bản 0.1.1
+Gói `thienan-vat-tu-2`, phiên bản 0.1.2
 
 | Skill | Dùng khi |
 |---|---|
@@ -203,7 +203,7 @@ Gói `thienan-vat-tu-2`, phiên bản 0.1.1
 
 ## Bộ phận Văn phòng dự án
 
-Gói `thienan-van-phong-du-an`, phiên bản 0.1.1
+Gói `thienan-van-phong-du-an`, phiên bản 0.1.2
 
 | Skill | Dùng khi |
 |---|---|
@@ -215,7 +215,7 @@ Gói `thienan-van-phong-du-an`, phiên bản 0.1.1
 
 ## Phòng Quản lý Dự án
 
-Gói `thienan-quan-ly-du-an`, phiên bản 0.1.1
+Gói `thienan-quan-ly-du-an`, phiên bản 0.1.2
 
 | Skill | Dùng khi |
 |---|---|
@@ -226,7 +226,7 @@ Gói `thienan-quan-ly-du-an`, phiên bản 0.1.1
 
 ## Phòng Quản lý dự án số 1
 
-Gói `thienan-quan-ly-du-an-so-1`, phiên bản 0.1.1
+Gói `thienan-quan-ly-du-an-so-1`, phiên bản 0.1.2
 
 | Skill | Dùng khi |
 |---|---|
@@ -235,7 +235,7 @@ Gói `thienan-quan-ly-du-an-so-1`, phiên bản 0.1.1
 
 ## Đoàn Tư vấn Giám sát
 
-Gói `thienan-tu-van-giam-sat`, phiên bản 0.1.1
+Gói `thienan-tu-van-giam-sat`, phiên bản 0.1.2
 
 | Skill | Dùng khi |
 |---|---|
@@ -246,7 +246,7 @@ Gói `thienan-tu-van-giam-sat`, phiên bản 0.1.1
 
 ## Đoàn Tư vấn Quản lý dự án
 
-Gói `thienan-tu-van-qlda`, phiên bản 0.1.1
+Gói `thienan-tu-van-qlda`, phiên bản 0.1.2
 
 | Skill | Dùng khi |
 |---|---|
@@ -259,14 +259,14 @@ Gói `thienan-tu-van-qlda`, phiên bản 0.1.1
 
 ## Ban Điều hành dự án Dân dụng và Công nghiệp
 
-Gói `thienan-dan-dung-cong-nghiep`, phiên bản 0.1.1
+Gói `thienan-dan-dung-cong-nghiep`, phiên bản 0.1.2
 
 | Skill | Dùng khi |
 |---|---|
 | `thienan-an-toan-cong-truong-dan-dung` | nhắc đến họp an toàn đầu ca, toolbox, kiểm tra giàn giáo, làm việc trên cao, hố đào, dây an toàn, vi phạm an toàn, tai nạn công trường |
 | `thienan-ban-dieu-hanh-dan-dung` | nhắc đến điều phối công trình, điều người giữa công trình, kiểm điểm chỉ huy, công trình chậm, lỗ, họp ban điều hành |
 | `thienan-chi-huy-pho-hoan-thien` | nhắc đến hoàn thiện, chống thấm, trát, ốp lát, sơn, trần, cửa, căn mẫu, sửa lỗi bàn giao, punch list |
-| `thienan-chi-huy-pho-me` | nhắc đến tiến độ M&E công trình, chờ đặt ống, thầu phụ điện nước, phối hợp trần, chạy thử hệ thống, thiếu vật tư M&E |
+| `thienan-chi-huy-pho-me` | người điều phối M&E của cả công trình nhắc đến tiến độ M&E, điều thầu phụ, chờ đặt ống, thầu phụ điện nước, phối hợp trần, chạy thử hệ thống, thiếu vật tư M&E |
 | `thienan-chi-huy-truong-dan-dung` | nhắc đến kế hoạch tuần công trường, giao việc tổ đội, biện pháp thi công, chu kỳ sàn, đổ bê tông, họp công trường, báo cáo ngày |
 | `thienan-dien-nuoc-cong-truong-dan-dung` | nhắc đến điện tạm, tủ điện công trường, nhảy aptomat, rò điện, bơm nước thi công, chiếu sáng công trường, mất nước |
 | `thienan-gop-y-dan-dung-cong-nghiep` | người dùng nói ghi góp ý, câu trả lời sai rồi, phòng mình không làm như vậy, lần sau nhớ làm thế này, làm theo mẫu của tôi, hoặc đồng ý ghi góp ý sau khi sửa kết quả |
@@ -280,7 +280,7 @@ Gói `thienan-dan-dung-cong-nghiep`, phiên bản 0.1.1
 
 ## Ban Điều hành Dự án Hạ tầng giao thông
 
-Gói `thienan-ha-tang-giao-thong`, phiên bản 0.1.1
+Gói `thienan-ha-tang-giao-thong`, phiên bản 0.1.2
 
 | Skill | Dùng khi |
 |---|---|
@@ -296,7 +296,7 @@ Gói `thienan-ha-tang-giao-thong`, phiên bản 0.1.1
 
 ## Phòng An ninh và An toàn
 
-Gói `thienan-an-ninh-an-toan`, phiên bản 0.1.1
+Gói `thienan-an-ninh-an-toan`, phiên bản 0.1.2
 
 | Skill | Dùng khi |
 |---|---|

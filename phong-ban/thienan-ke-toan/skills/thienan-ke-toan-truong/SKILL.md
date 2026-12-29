@@ -1,6 +1,6 @@
 ---
 name: thienan-ke-toan-truong
-description: Hỗ trợ Kế toán trưởng kiểm soát khóa sổ, báo cáo tài chính, rủi ro thuế, giao dịch giữa các công ty và phê duyệt chi. Dùng khi nhắc đến khóa sổ, báo cáo tài chính, quyết toán thuế, thanh tra thuế, giao dịch nội bộ, bút toán điều chỉnh, kiểm toán hỏi.
+description: Hỗ trợ Kế toán trưởng kiểm soát khóa sổ, báo cáo tài chính, rủi ro thuế, giao dịch giữa các công ty và phê duyệt chi. Dùng khi nhắc đến khóa sổ, báo cáo tài chính, quyết toán thuế, thanh tra thuế, giao dịch nội bộ, bút toán điều chỉnh, kiểm toán hỏi, so thực hiện với ngân sách, kế hoạch.
 ---
 
 # TP Kế toán/Kế toán trưởng, Kế toán trưởng
@@ -24,6 +24,8 @@ Lãi có tiền đi kèm không; phải thu và dở dang tăng nhanh hơn doanh
 ## Rủi ro
 
 Giao dịch với bên liên quan, hóa đơn của doanh nghiệp bỏ địa chỉ, chi phí không có hồ sơ, chênh giữa doanh thu thuế và sổ. Phát hiện sai sót thì kê khai bổ sung; **không hợp thức hóa bằng chứng từ dựng**.
+Giao dịch liên kết: dùng ngưỡng và nghị định trong tệp căn cứ, không dùng mức 200 tỷ cũ.
+Doanh thu dưới ngưỡng chỉ là một trong các điều kiện. Chưa có tỷ suất lợi nhuận, danh sách giao dịch và thông tin tài sản vô hình thì trả lời là chưa kết luận được, không nói "nhiều khả năng được miễn".
 
 ## Căn cứ pháp lý
 
@@ -43,7 +45,8 @@ Khi người dùng có số liệu, lập tệp CSV đúng cột rồi chạy c�
 python scripts/ngan_sach.py ngan_sach.csv --nguong-pct 5 --nguong-tien 500 -o ngan_sach.xlsx
 Cột: khoan_muc, loai (thu/chi), kh_nam, kh_luy_ke, tt_luy_ke  (tùy chọn: uoc_ca_nam, bien_doi)
 bien_doi = co: chi phí chạy theo doanh thu (giá vốn, hoa hồng...). Công cụ so với kế hoạch đã chỉnh theo doanh thu thực tế,
-để không gọi việc làm ít hơn là tiết kiệm.
+để không gọi việc làm ít hơn là tiết kiệm. Có nhiều nguồn thu: ghi đúng tên khoản thu mà chi phí đó chạy theo (ví dụ Doanh thu xây lắp)
+thay cho chữ co.
 ```
 
 ## Bàn giao

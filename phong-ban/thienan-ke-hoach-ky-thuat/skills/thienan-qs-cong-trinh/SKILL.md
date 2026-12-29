@@ -19,6 +19,7 @@ description: Hỗ trợ kỹ sư QS tại công trình xác nhận khối lượ
 |---|---|---|---|---|---|---|
 
 Trừ làm lại do lỗi, vật tư hao vượt chỉ khi có biên bản hai bên.
+Chủ đầu tư chưa nghiệm thu không tự động là lý do giữ tiền thầu phụ: xem hợp đồng thầu phụ có điều kiện đó không.
 
 ## Phát sinh
 
@@ -47,10 +48,12 @@ Trừ theo tỷ lệ mỗi đợt: --thu-hoi-pct 40 --thu-hoi-tu-dot 2. Cách kh
 **Sổ thay đổi, phát sinh của dự án** (`scripts/so_thay_doi.py`)
 
 ```text
-python scripts/so_thay_doi.py thay_doi.csv --gia-hd 100000 --ngay 2027-01-11 -o thay_doi.xlsx
+python scripts/so_thay_doi.py thay_doi.csv --gia-hd 100000 --ngay 2027-01-11 --han-thong-bao 7 -o thay_doi.xlsx
+--han-thong-bao: số ngày lịch hợp đồng cho phép thông báo phát sinh. --vai chu_dau_tu khi làm cho chủ đầu tư, tư vấn quản lý dự án.
+--ngan-sach, --rui-ro: in dự báo giá trị cuối và so ngân sách.
 Cột: ma, noi_dung, nguon, ngay, gia_de_nghi, gia_duyet, chi_phi, so_ngay, trang_thai (moi/da_gui/duyet/tu_choi/loi_minh), da_lam (co/khong/mot_phan)
-     (tùy chọn: ngay_thong_bao: ngày đã gửi thông báo bằng văn bản cho chủ đầu tư)
-loi_minh: lỗi của nhà thầu, không đòi được; ghi để biết chi phí, không gửi đi.
+     (tùy chọn: ngay_thong_bao: ngày đã gửi thông báo bằng văn bản cho chủ đầu tư; kha_nang: % khả năng được duyệt, dùng cho dự báo cuối)
+loi_minh: lỗi của nhà thầu, không đòi được; ghi để biết chi phí. Với --vai chu_dau_tu: lỗi của nhà thầu hoặc tư vấn, xem quyền đòi lại.
 ```
 
 ## Bàn giao

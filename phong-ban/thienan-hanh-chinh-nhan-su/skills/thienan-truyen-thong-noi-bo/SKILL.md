@@ -20,10 +20,17 @@ Cắt giảm, chậm lương, tai nạn: nói điều đã biết, chưa biết,
 ## Hình ảnh, cá nhân
 
 Xin phép trước khi dùng ảnh, câu chuyện riêng. Không đăng hồ sơ thầu, giá, vị trí an ninh trong ảnh công trình. Ảnh thiếu mũ, dây an toàn thì không dùng.
+Không công bố lương, thưởng, kỷ luật, sức khỏe gắn tên từng người: công khai quy chế, cách tính; số cá nhân gửi riêng.
 
 ## Sự kiện
 
 Mục tiêu, người dự, kinh phí, phân công, kịch bản, phương án mưa, an toàn.
+
+## Căn cứ pháp lý
+
+- `references/phap-ly-quan-tri.md`: doanh nghiệp, lao động, quản trị
+
+Chỉ dẫn điều có trong tệp hoặc vừa tra được; ghi rõ khi chưa đối chiếu bản gốc.
 
 ## Bàn giao
 

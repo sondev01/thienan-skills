@@ -6,7 +6,7 @@
 |---|---|---|
 | Trưởng phòng Pháp chế; Phó phòng Pháp chế | `thienan-truong-phong-phap-che` | theo_doi_han |
 | Chuyên viên Pháp chế | `thienan-ra-soat-hop-dong` | bang_thanh_toan, cham_thanh_toan |
-| Chuyên viên Pháp chế | `thienan-tranh-chap-tu-van-luat` | tuoi_no, theo_doi_han |
+| Chuyên viên Pháp chế | `thienan-tranh-chap-tu-van-luat` | tuoi_no, theo_doi_han, cham_thanh_toan |
 | Cả phòng | `thienan-gop-y-phap-che` | |
 
 > Phần việc từng vị trí đang suy từ tên chức danh và thông lệ ngành. Người phụ trách phòng cần duyệt và điền `shared/quy-dinh-phong.md` trước khi dùng rộng. Căn cứ pháp lý rà ngày 29/12/2026, chưa đối chiếu bản ký số.

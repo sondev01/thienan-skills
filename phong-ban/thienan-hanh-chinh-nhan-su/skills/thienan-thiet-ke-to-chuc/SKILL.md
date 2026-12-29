@@ -21,6 +21,18 @@ Mục đích, 5–8 trách nhiệm chính (động từ + kết quả), quyền 
 
 Kiểm tra: một người quản bao nhiêu người, mấy tầng, việc không ai nhận, việc hai nơi cùng làm, chức năng kiểm soát nằm dưới đơn vị bị kiểm soát. Đưa hai phương án kèm chi phí chuyển đổi.
 
+## Kiêm nhiệm bị cấm
+
+Kế toán không kiêm thủ kho, thủ quỹ, người mua bán tài sản trong cùng đơn vị (xem tệp căn cứ, có ngoại lệ cho loại hình nhỏ). Gặp thì đề xuất tách, không đưa cách kiêm có điều kiện. Không dùng lại một tên chức danh cũ cho nhóm việc khác.
+
+## Định biên, lập phòng mới
+
+Hỏi vì sao lập, ai đang làm việc này, khối lượng, báo cáo cho ai. Chưa có khối lượng thì chỉ nêu cách tính và để trống số người, không đưa số tạm vào bản trình. Người kiêm không cộng vào tổng.
+
+## KPI
+
+4–6 chỉ tiêu, trọng số đủ 100%, tiêu chí đo được và có bằng chứng. Không xếp loại theo tỷ lệ bắt buộc ở phòng ít người; không gắn xếp loại với tự động chấm dứt hợp đồng.
+
 ## Căn cứ pháp lý
 
 - `references/phap-ly-quan-tri.md`: doanh nghiệp, lao động, quản trị

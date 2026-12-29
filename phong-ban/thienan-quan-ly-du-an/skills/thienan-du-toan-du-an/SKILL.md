@@ -42,7 +42,7 @@ Cột: cong_tac, dvt, khoi_luong, don_gia, thanh_tien   (tùy chọn: ma). Dòng
 
 ```text
 python scripts/tong_hop_du_toan.py cong_tac.csv --chi-phi-chung 7.3 --ty-le-tt 2.5 --thu-nhap 5.5 \
-    --vat 8 --nha-tam 1.1 -o du_toan.xlsx
+    --vat 10 --nha-tam 1.1 -o du_toan.xlsx
 (các con số trên chỉ minh họa cú pháp)
 
 Cột: ma, cong_tac, dvt, khoi_luong, vl, nc, m   (vl/nc/m là ĐƠN GIÁ cho 1 đơn vị, đồng)
@@ -52,10 +52,12 @@ Mọi tỷ lệ đều nhập theo %, không có giá trị mặc định: phả
 **Sổ thay đổi, phát sinh của dự án** (`scripts/so_thay_doi.py`)
 
 ```text
-python scripts/so_thay_doi.py thay_doi.csv --gia-hd 100000 --ngay 2027-01-11 -o thay_doi.xlsx
+python scripts/so_thay_doi.py thay_doi.csv --gia-hd 100000 --ngay 2027-01-11 --han-thong-bao 7 -o thay_doi.xlsx
+--han-thong-bao: số ngày lịch hợp đồng cho phép thông báo phát sinh. --vai chu_dau_tu khi làm cho chủ đầu tư, tư vấn quản lý dự án.
+--ngan-sach, --rui-ro: in dự báo giá trị cuối và so ngân sách.
 Cột: ma, noi_dung, nguon, ngay, gia_de_nghi, gia_duyet, chi_phi, so_ngay, trang_thai (moi/da_gui/duyet/tu_choi/loi_minh), da_lam (co/khong/mot_phan)
-     (tùy chọn: ngay_thong_bao: ngày đã gửi thông báo bằng văn bản cho chủ đầu tư)
-loi_minh: lỗi của nhà thầu, không đòi được; ghi để biết chi phí, không gửi đi.
+     (tùy chọn: ngay_thong_bao: ngày đã gửi thông báo bằng văn bản cho chủ đầu tư; kha_nang: % khả năng được duyệt, dùng cho dự báo cuối)
+loi_minh: lỗi của nhà thầu, không đòi được; ghi để biết chi phí. Với --vai chu_dau_tu: lỗi của nhà thầu hoặc tư vấn, xem quyền đòi lại.
 ```
 
 ## Bàn giao

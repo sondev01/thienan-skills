@@ -14,6 +14,7 @@ description: Hỗ trợ nhân viên Điện nước công trường hạ tầng 
 ## Điện theo tuyến
 
 Máy phát đặt nơi thoáng, xa lán ngủ (khí CO gây chết người), nối đất, chống rò, không đấu vào lưới. Dây qua đường phải chôn ống hoặc treo đúng chiều cao.
+Chọn dây: hỏi tổng công suất, 1 pha hay 3 pha, chiều dài; tuyến dài phải tính sụt áp. Người phụ trách điện chốt cỡ dây và aptomat. Ổ cắm máy cầm tay có chống rò 30 mA; loại 300 mA ở tủ tổng không thay được.
 
 ## Đèn đêm
 
@@ -22,6 +23,7 @@ Kiểm trước khi trời tối, có pin dự phòng; tắt đèn cảnh báo l
 ## Bơm hố móng
 
 Bơm có chống rò, treo bằng dây chịu lực chứ không bằng dây điện, **không ai đứng dưới nước khi bơm đang chạy**.
+Giờ cạn = nước trong hố ÷ (tổng lưu lượng bơm − nước ngầm vào), trừ hao lưu lượng theo cột áp. Máy phát: kW = kVA × hệ số công suất; khởi động từng bơm một. Cạn rồi vẫn giữ bơm duy trì.
 
 ## Nước
 

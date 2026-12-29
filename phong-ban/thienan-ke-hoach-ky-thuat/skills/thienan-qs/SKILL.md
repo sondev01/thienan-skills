@@ -12,6 +12,7 @@ description: Hỗ trợ kỹ sư QS văn phòng bóc khối lượng từ bản 
 ## Bóc
 
 Ghi phiên bản bản vẽ, nguyên tắc đo, trục và tầng cho từng dòng để người khác kiểm lại được. Kích thước mờ thì ghi cần làm rõ, không ước lượng rồi coi là số thật. Khấu trừ giao cột, dầm, sàn, lỗ mở theo quy ước đã chốt.
+Bê tông đo theo kích thước hình học, không trừ thể tích cốt thép, trừ khi hợp đồng hoặc hồ sơ mời thầu quy định khác.
 
 ## Tự kiểm
 

@@ -12,6 +12,7 @@ description: Hỗ trợ quản lý thiết kế Kiến trúc rà soát mặt b�
 ## Rà theo lớp
 
 Chỉ tiêu (mật độ, chiều cao, khoảng lùi, hệ số), công năng và luồng, thoát nạn, người khuyết tật, cấu tạo chống thấm, khả năng thi công, bảo trì, chi phí.
+Thoát nạn: chiều mở cửa, chiều rộng, khoảng cách theo quy chuẩn an toàn cháy QCVN 06 bản hiện hành.
 
 ## Khớp bộ môn
 
@@ -43,7 +44,13 @@ Khi người dùng có số liệu, lập tệp CSV đúng cột rồi chạy c�
 
 ```text
 python scripts/theo_doi_han.py ho_so.csv --ngay 2027-01-11 --truoc 15 -o theo_doi_han.xlsx
-Cột: ma, noi_dung, nguoi, han, trang_thai (chua/dang/cho_ben_ngoai/xong)   (tùy chọn: nhom, vuong_mac, buoc_tiep)
+Cột: ma, noi_dung, nguoi, han, trang_thai (chua/dang/cho_ben_ngoai/xong/con_han)
+Tùy chọn: nhom, vuong_mac, buoc_tiep
+          muc_do     nguy_hiem (nguy hiểm tính mạng: luôn xếp đầu), cao (hạn tòa, thuế, bảo lãnh...), thuong
+          bao_truoc  số ngày phải làm trước hạn (nộp gia hạn, báo chấm dứt): công cụ xếp theo hạn trừ số ngày này
+          can_truoc  ngày công việc cần kết quả; hạn muộn hơn ngày này thì báo và xếp theo ngày sớm hơn
+          phu_thuoc  mã việc phải xong trước; hạn sớm hơn việc đó thì báo sai trình tự
+con_han = giấy tờ còn hiệu lực, chỉ theo dõi. Ngày làm việc phải đổi ra ngày cụ thể trước khi nhập.
 han để trống: đưa vào danh sách chưa có hạn, không tự đặt hạn.
 ```
 

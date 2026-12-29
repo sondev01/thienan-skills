@@ -16,6 +16,7 @@ from xlsx_chung import (KL, NEN_CANH_BAO, NEN_NHOM, TIEN, LoiDuLieu, an_toan, ch
 def ra_soat(dong):
     """dong: [(hàng, mã, tên, đvt, kl, đg, tt)], số trống là None -> [(hàng, vấn đề, ảnh hưởng tiền hoặc None, cách sửa)]."""
     loi, thay = [], {}
+    tong = sum((x[4] or 0) * (x[5] or 0) for x in dong)
     for h, ma, ten, dvt, kl, dg, tt in dong:
         if kl is None or kl == 0:
             loi.append((h, f"{ten}: khối lượng trống hoặc bằng 0", None, "Bổ sung khối lượng"))
@@ -23,13 +24,16 @@ def ra_soat(dong):
             loi.append((h, f"{ten}: chưa có đơn giá", None, "Bổ sung đơn giá có nguồn"))
         if None not in (kl, dg, tt) and abs(kl * dg - tt) > max(1, 1e-6 * abs(tt)):
             loi.append((h, f"{ten}: nhân sai, {kl:g} x {dg:,.0f} = {kl * dg:,.0f} nhưng ghi {tt:,.0f}", tt - kl * dg, "Dùng công thức"))
-        if re.match(r"^100\s*(m|kg|md)", dvt.lower()) and kl and kl >= 100:
-            loi.append((h, f"{ten}: đơn vị {dvt} mà khối lượng {kl:g}, tức {kl * 100:,.0f} đơn vị gốc. Nghi quên chia 100",
+        if re.match(r"^100\s*(m|kg|md)", dvt.lower()) and kl and (kl >= 100 or (kl >= 10 and dg and kl * dg > 0.25 * tong)):
+            loi.append((h, f"{ten}: đơn vị {dvt} mà khối lượng {kl:g}, tức {kl * 100:,.0f} đơn vị gốc"
+                        + (". Nghi quên chia 100" if kl >= 100 else f", chiếm {kl * dg / tong:.0%} dự toán. Kiểm có quên chia 100 không"),
                         kl * dg * 0.99 if dg else None, f"Đối chiếu bản vẽ; nếu đúng là quên chia thì sửa thành {kl / 100:g}"))
-        khoa = (chuan_hoa(ma) or chuan_hoa(ten), chuan_hoa(dvt), kl)
-        if kl and khoa in thay:
-            loi.append((h, f"{ten}: cùng mã, đơn vị, khối lượng với dòng {thay[khoa]}", kl * dg if dg else None, "Đối chiếu bản vẽ, nếu trùng thì bỏ một dòng"))
-        thay.setdefault(khoa, h)
+        khoa = [("tên", chuan_hoa(ten), chuan_hoa(dvt), kl)] + ([("mã", chuan_hoa(ma), chuan_hoa(dvt), kl)] if chuan_hoa(ma) else [])
+        trung = next((k for k in khoa if kl and k in thay), None)
+        if trung:
+            loi.append((h, f"{ten}: cùng {trung[0]}, đơn vị, khối lượng với dòng {thay[trung]}", kl * dg if dg else None, "Đối chiếu bản vẽ, nếu trùng thì bỏ một dòng"))
+        for k in khoa:
+            thay.setdefault(k, h)
     return sorted(loi, key=lambda x: (x[2] is None, -abs(x[2] or 0)))
 
 

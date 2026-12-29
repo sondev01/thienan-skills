@@ -20,6 +20,7 @@ Trả lời đúng trình tự tiêu chí đánh giá. Năng lực, nhân sự, 
 ## Trước khi nộp
 
 Người thứ hai kiểm chéo: tên gói, số tiền số và chữ, hiệu lực, bảo lãnh đúng thụ hưởng, chữ ký số còn hạn, tệp mở được. Nộp sớm ít nhất một ngày.
+Hiệu lực bảo đảm dự thầu = hiệu lực hồ sơ dự thầu + 30 ngày (*), lấy đúng số ngày, mẫu và tên bên thụ hưởng trong hồ sơ mời thầu; so bản nháp ngân hàng trước khi phát hành. Trước giờ đóng thầu được sửa, thay thế, rút hồ sơ.
 
 ## Cạnh tranh
 
@@ -39,7 +40,13 @@ Khi người dùng có số liệu, lập tệp CSV đúng cột rồi chạy c�
 
 ```text
 python scripts/theo_doi_han.py ho_so.csv --ngay 2027-01-11 --truoc 15 -o theo_doi_han.xlsx
-Cột: ma, noi_dung, nguoi, han, trang_thai (chua/dang/cho_ben_ngoai/xong)   (tùy chọn: nhom, vuong_mac, buoc_tiep)
+Cột: ma, noi_dung, nguoi, han, trang_thai (chua/dang/cho_ben_ngoai/xong/con_han)
+Tùy chọn: nhom, vuong_mac, buoc_tiep
+          muc_do     nguy_hiem (nguy hiểm tính mạng: luôn xếp đầu), cao (hạn tòa, thuế, bảo lãnh...), thuong
+          bao_truoc  số ngày phải làm trước hạn (nộp gia hạn, báo chấm dứt): công cụ xếp theo hạn trừ số ngày này
+          can_truoc  ngày công việc cần kết quả; hạn muộn hơn ngày này thì báo và xếp theo ngày sớm hơn
+          phu_thuoc  mã việc phải xong trước; hạn sớm hơn việc đó thì báo sai trình tự
+con_han = giấy tờ còn hiệu lực, chỉ theo dõi. Ngày làm việc phải đổi ra ngày cụ thể trước khi nhập.
 han để trống: đưa vào danh sách chưa có hạn, không tự đặt hạn.
 ```
 

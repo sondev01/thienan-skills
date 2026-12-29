@@ -16,6 +16,7 @@ Mỗi hệ: thiết bị (đếm), tuyến (dài theo mặt bằng + đoạn đ�
 ## Hay thiếu
 
 Đoạn cáp lên xuống thiết bị, đầu cốt, hộp nối, giá treo, bảo ôn, sơn, chèn chống cháy lỗ xuyên, thử áp, cân chỉnh, chạy thử, kéo cáp tạm, tài liệu hoàn công.
+Không gộp để giảm khối lượng: báo cháy, điện nhẹ và cáp động lực đi ống, máng riêng; đổi cách đi dây phải có thiết kế điện, PCCC chấp thuận.
 
 ## Ống gió, bảo ôn
 

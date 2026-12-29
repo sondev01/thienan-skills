@@ -5,139 +5,139 @@
       "repo": "thienan-ban-giam-doc",
       "ten": "Ban Giám đốc",
       "khoi": "Điều hành",
-      "commit": "a5ee3e0e01c10dfcaf460b60dd78f7236ae81d40"
+      "commit": "97da481d702ef60dcf5e05a48f0f3c8f36f674a4"
     },
     {
       "repo": "thienan-tro-ly-thu-ky",
       "ten": "Ban Trợ lý, Thư ký",
       "khoi": "Điều hành",
-      "commit": "a755ebf3689ae79ecb4e21a1151793f4eef64c16"
+      "commit": "7d745f4f4ff5469b0952165bbc986f59d1662a22"
     },
     {
       "repo": "thienan-hanh-chinh-nhan-su",
       "ten": "Phòng Hành chính Nhân sự",
       "khoi": "Văn phòng",
-      "commit": "d0f036bac24cf438a40c2ebfd3c696be66755b34"
+      "commit": "3ba674531e97f08e429cc736bfbe98a7f76c3357"
     },
     {
       "repo": "thienan-phap-che",
       "ten": "Phòng Pháp chế",
       "khoi": "Văn phòng",
-      "commit": "e53cea17aa792999d80407028c482603107eda52"
+      "commit": "1368e7bc27bc8af4dc154d7f3f79e91f7dafedfb"
     },
     {
       "repo": "thienan-ke-toan",
       "ten": "Phòng Kế toán",
       "khoi": "Văn phòng",
-      "commit": "cfddb2a21b702aeb566f333428bca2fb776f08cb"
+      "commit": "2e7c3156eb997d3fc3fdee328d6d3879b57c2728"
     },
     {
       "repo": "thienan-tai-chinh",
       "ten": "Phòng Tài chính",
       "khoi": "Văn phòng",
-      "commit": "373173f3be8fa1c654378536bbc7088dfe64d0ca"
+      "commit": "cf7b5c4d125c864cf905697807e96afc21d700cb"
     },
     {
       "repo": "thienan-dau-tu",
       "ten": "Phòng Đầu tư",
       "khoi": "Đầu tư, kinh doanh",
-      "commit": "8a7d8e52d6526e57ebf79c36f5bb557709c719d3"
+      "commit": "5f311d7af83b3a7ad59945160a0c2f678365aafa"
     },
     {
       "repo": "thienan-quan-ly-dat-dai",
       "ten": "Phòng Quản lý Đất đai",
       "khoi": "Đầu tư, kinh doanh",
-      "commit": "f9571d198b44e87d1af35f255979d0495caef34d"
+      "commit": "c79ed0819487e1bdfaf1b282179430bcc3b216cb"
     },
     {
       "repo": "thienan-kinh-doanh-bds",
       "ten": "Phòng Kinh doanh Bất động sản",
       "khoi": "Đầu tư, kinh doanh",
-      "commit": "d47e2282921b61c54b06e049506b27cb8d586a9a"
+      "commit": "d35b0a047d34df66152e1736e760410f38063f21"
     },
     {
       "repo": "thienan-van-hanh-ccn",
       "ten": "Ban vận hành CCN",
       "khoi": "Đầu tư, kinh doanh",
-      "commit": "8e74a0fa9c3145cfeaa2ec79cf2660e6b6801193"
+      "commit": "7430003fbda173525b7834d372639fd125216d59"
     },
     {
       "repo": "thienan-ke-hoach-ky-thuat",
       "ten": "Phòng Kế hoạch Kỹ thuật",
       "khoi": "Kỹ thuật, vật tư",
-      "commit": "f3cace3dee4a113ea63610369a8f0a790ba67517"
+      "commit": "7bc0512917fe6c0fd0f576923eae867ab73e4567"
     },
     {
       "repo": "thienan-quan-ly-thiet-ke",
       "ten": "Phòng Quản lý Thiết kế",
       "khoi": "Kỹ thuật, vật tư",
-      "commit": "dcfffbe17941615c84aa020898a8b456cd5e3a99"
+      "commit": "4684930979e19d9482a4a108dd229255c4e5fcc7"
     },
     {
       "repo": "thienan-thiet-ke-norvis",
       "ten": "Phòng Thiết kế (Norvis)",
       "khoi": "Kỹ thuật, vật tư",
-      "commit": "fd6f9642b5cb4554f4fbb4ddd90088d91853611b"
+      "commit": "bce10b09bbc1fa8f1d7720fae0e5d264d36cd82b"
     },
     {
       "repo": "thienan-vat-tu-1",
       "ten": "Phòng Vật tư số 1",
       "khoi": "Kỹ thuật, vật tư",
-      "commit": "c51b3d74a1270c8e44e25193ce0dea90a5e26cc1"
+      "commit": "92d7ae2c0aca850332163e3ae31cc9031be9870d"
     },
     {
       "repo": "thienan-vat-tu-2",
       "ten": "Phòng Vật tư số 2",
       "khoi": "Kỹ thuật, vật tư",
-      "commit": "621d0a0c133fc0f35cb969a22012004ea6d280f9"
+      "commit": "3a25952ddeb3bbd86f09d481c67b5ff5cb9ce2fb"
     },
     {
       "repo": "thienan-van-phong-du-an",
       "ten": "Bộ phận Văn phòng dự án",
       "khoi": "Dự án, công trường",
-      "commit": "d275914d14c6bed35f2d7e3a13227d711f3c0bc7"
+      "commit": "4c2ed2883a2d251e4cfd927903c42945702ece39"
     },
     {
       "repo": "thienan-quan-ly-du-an",
       "ten": "Phòng Quản lý Dự án",
       "khoi": "Dự án, công trường",
-      "commit": "498bd53a9e5bd3363e74bc2310e5370d7778a1c3"
+      "commit": "63b5394a0e7fdb4ec504f33679a036390c6d4b94"
     },
     {
       "repo": "thienan-quan-ly-du-an-so-1",
       "ten": "Phòng Quản lý dự án số 1",
       "khoi": "Dự án, công trường",
-      "commit": "3af22062392da65eb0eefb75adb287ab9f0d0fdf"
+      "commit": "03f6570fc52e328b929c42807b274f2ac1fc2d26"
     },
     {
       "repo": "thienan-tu-van-giam-sat",
       "ten": "Đoàn Tư vấn Giám sát",
       "khoi": "Dự án, công trường",
-      "commit": "185ae82601640f4f123bec4a0dd36da91f425ded"
+      "commit": "55d26d663e6ac2cfce9492628dc51e3e2d5177f4"
     },
     {
       "repo": "thienan-tu-van-qlda",
       "ten": "Đoàn Tư vấn Quản lý dự án",
       "khoi": "Dự án, công trường",
-      "commit": "62c991a406103cf8a0a126d67fffae4faf7d7a0d"
+      "commit": "e1ec57baf5fe486d303b00a05a09cdc9f4cf1edf"
     },
     {
       "repo": "thienan-dan-dung-cong-nghiep",
       "ten": "Ban Điều hành dự án Dân dụng và Công nghiệp",
       "khoi": "Dự án, công trường",
-      "commit": "7932e072b2027cb5cb4ed22540afeeac30543ecb"
+      "commit": "17ccd0c6232bc78896dcd06eeb64aa29c289516c"
     },
     {
       "repo": "thienan-ha-tang-giao-thong",
       "ten": "Ban Điều hành Dự án Hạ tầng giao thông",
       "khoi": "Dự án, công trường",
-      "commit": "88c09303e9a5bf4af2a24c967dad37f2f7e281f6"
+      "commit": "77eec316be71432a3375bbfc13958ae733830198"
     },
     {
       "repo": "thienan-an-ninh-an-toan",
       "ten": "Phòng An ninh và An toàn",
       "khoi": "Dự án, công trường",
-      "commit": "5259dad38500b9405f83c1bb50b139b73d4eff06"
+      "commit": "b688170128cab91e1de6476de6fb353376b17675"
     }
   ]
 }

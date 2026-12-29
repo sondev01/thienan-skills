@@ -16,6 +16,7 @@ Công năng, chiều cao, diện tích, khối tích, hạng nguy hiểm cháy, 
 ## Rà hồ sơ
 
 Bậc chịu lửa, ngăn cháy, số lối thoát, khoảng cách và chiều rộng thoát nạn, hút khói, báo cháy, chữa cháy, bể và bơm (có dự phòng), nguồn điện ưu tiên, đường xe chữa cháy, giấy tờ thiết bị.
+Bể nước chữa cháy: cộng từng hệ lưu lượng (l/s) × 3,6 × số giờ, so với dung tích hữu ích và nguồn bổ sung; đổi hàng lưu kho thì tính lại từ cường độ phun.
 
 ## Thay đổi
 
@@ -24,6 +25,10 @@ Bậc chịu lửa, ngăn cháy, số lối thoát, khoảng cách và chiều r
 ## Nguyên tắc
 
 Không tư vấn né diện thẩm định bằng khai sai diện tích hoặc công năng. Không bịt lối thoát, tắt hệ thống để tiện thi công.
+
+## Nghiệm thu
+
+Công an không còn kiểm tra kết quả nghiệm thu: chủ đầu tư tự tổ chức nghiệm thu, tự chịu trách nhiệm và phải khai báo trên hệ thống Cơ sở dữ liệu PCCC và truyền tin báo cháy trước khi đưa công trình vào hoạt động. Không soạn văn bản xin công an kiểm tra nghiệm thu theo lối cũ.
 
 ## Căn cứ pháp lý
 

@@ -12,10 +12,12 @@ description: Hỗ trợ kỹ sư cấp thoát nước tính nhu cầu nước, b
 ## Dữ liệu
 
 Số người hoặc loại sản xuất, tiêu chuẩn dùng nước theo hồ sơ, giờ cao điểm, nguồn và áp lực, cao độ cống đấu nối, cường độ mưa địa phương.
+Bể tự hoại: dung tích = phần nước (lưu lượng × thời gian lưu) + phần bùn; ghi định mức đang dùng và nguồn. Thiếu số người, cao độ thì chỉ đưa bản giả định, không chốt.
 
 ## Kiểm tra
 
 Bể: sinh hoạt tách dung tích chữa cháy. Bơm: lưu lượng và cột áp gồm tổn thất, chênh cao, áp yêu cầu. Thoát tự chảy: độ dốc, vận tốc, cao độ đáy đầu và cuối phải nối được ra cống. Nước mưa tách nước thải.
+Độ dốc lớn nhất làm được = chênh cao đáy đầu và cuối ÷ chiều dài; so với dốc thiết kế và dốc tối thiểu, rồi kiểm vận tốc tự làm sạch và mực nước tại hố đấu nối.
 
 ## Nhà xưởng, cụm công nghiệp
 

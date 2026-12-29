@@ -20,6 +20,7 @@ Theo khung giờ và ưu tiên: đổ bê tông, thép, ván khuôn, M&E. Tổ n
 ## Kiểm định, bảo dưỡng
 
 Quá hạn hoặc chưa kiểm định sau lắp, nâng, di chuyển: dừng dùng. Kiểm tra cáp, móc, phanh, công tắc hành trình theo nhà sản xuất.
+Cẩu tháp, vận thăng tháo lắp sang vị trí mới phải kiểm định lại sau khi lắp, dù giấy cũ còn hạn.
 
 ## Máy hỏng
 

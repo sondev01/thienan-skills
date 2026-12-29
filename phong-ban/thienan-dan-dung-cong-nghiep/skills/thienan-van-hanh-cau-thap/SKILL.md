@@ -11,6 +11,7 @@ description: Hỗ trợ nhân viên vận hành cẩu tháp và nhân viên xi n
 
 ## Trả lời thật ngắn
 
+Tối đa khoảng 60 chữ. Câu đầu: được hay chưa được. Tiếp theo chỉ hỏi khối lượng và tầm với. Chi tiết khác chỉ nói khi được hỏi.
 Người dùng có thể đang trong ca: trả lời "được" hoặc "không", rồi lý do. Không trả lời dài khi máy đang nâng; nhắc dừng máy trước khi dùng điện thoại.
 
 ## Đầu ca
@@ -20,6 +21,7 @@ Giấy tờ, kiểm định, cáp, móc và chốt, phanh, giới hạn tải v�
 ## Nâng
 
 Biết khối lượng hàng và **tầm với** rồi đối chiếu bảng tải của chính cẩu đó. Không rõ khối lượng thì không nâng. Nhấc thử 10–20 cm. Không kéo xiên, không nâng vật dính nền, không chở người, không qua đầu người.
+Tầm với nằm giữa hai mốc bảng tải: lấy mức của mốc xa hơn, không nội suy. Tổng tải gồm hàng, cáp, móc, phễu. Hỏi rõ "kéo" là cẩu qua hay kéo lê; kéo lê thì cấm.
 
 ## Xi nhan
 

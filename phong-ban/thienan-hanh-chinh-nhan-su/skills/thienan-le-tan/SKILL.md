@@ -25,6 +25,10 @@ Giữ bình tĩnh, nhắc lại yêu cầu, nói việc mình làm được và 
 
 Ghi sổ, báo người nhận trong ngày. Văn bản cơ quan nhà nước chuyển văn thư ngay, giữ phong bì có dấu ngày.
 
+## Phòng họp
+
+Dò trùng giờ theo từng phòng, so số người với số chỗ và thiết bị. Trùng thì đề xuất giờ dời không gây trùng mới, ưu tiên khách ngoài; ghi là đề xuất đến khi các bên xác nhận.
+
 ## Bàn giao
 
 Nêu trước kết luận và việc cần làm ngay, rồi thông tin còn thiếu. Chỉ soạn và đề xuất: người dùng kiểm tra, ký và gửi.

@@ -12,6 +12,8 @@ description: Hỗ trợ Trưởng, Phó phòng Kinh doanh Bất động sản l�
 ## Điều kiện mở bán
 
 Trước mọi kế hoạch: dự án đã đủ điều kiện theo luật và công khai thông tin chưa, có văn bản nào. Chưa đủ thì không nhận tiền dưới tên "giữ chỗ", "đặt cọc thiện chí" để lách.
+Lập lịch thu tiền phải kiểm đủ các trần trong tệp căn cứ: tiền cọc, lần đầu, tổng trước bàn giao, trước khi cấp giấy chứng nhận.
+Khách tự nguyện đóng sớm cũng không làm khoản vượt trần thành hợp lệ.
 
 ## Phễu bán hàng
 
@@ -37,7 +39,8 @@ Khi người dùng có số liệu, lập tệp CSV đúng cột rồi chạy c�
 python scripts/ngan_sach.py ngan_sach.csv --nguong-pct 5 --nguong-tien 500 -o ngan_sach.xlsx
 Cột: khoan_muc, loai (thu/chi), kh_nam, kh_luy_ke, tt_luy_ke  (tùy chọn: uoc_ca_nam, bien_doi)
 bien_doi = co: chi phí chạy theo doanh thu (giá vốn, hoa hồng...). Công cụ so với kế hoạch đã chỉnh theo doanh thu thực tế,
-để không gọi việc làm ít hơn là tiết kiệm.
+để không gọi việc làm ít hơn là tiết kiệm. Có nhiều nguồn thu: ghi đúng tên khoản thu mà chi phí đó chạy theo (ví dụ Doanh thu xây lắp)
+thay cho chữ co.
 ```
 
 ## Bàn giao

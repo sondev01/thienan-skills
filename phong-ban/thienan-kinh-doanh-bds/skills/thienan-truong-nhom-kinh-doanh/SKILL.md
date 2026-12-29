@@ -12,6 +12,7 @@ description: Hỗ trợ Trưởng nhóm kinh doanh giao mục tiêu tuần, kèm
 ## Giao chỉ tiêu
 
 Theo hoạt động kiểm soát được (cuộc gọi, lịch gặp) và kết quả. Người mới khác người cũ.
+Không phạt tiền, không trừ lương thay kỷ luật; thưởng và chế tài theo quy chế công ty, chuyển nhân sự.
 
 ## Kèm một người
 
@@ -28,6 +29,12 @@ Theo quy tắc và lịch sử ghi trên hệ thống, không theo ai nói trư�
 ## Bán hàng trung thực
 
 Chỉ nói số hàng còn, ngày tăng giá, ưu đãi đúng thực tế. Tạo khan hiếm giả làm mất khách và có thể vi phạm luật.
+
+## Căn cứ pháp lý
+
+- `references/phap-ly-quan-tri.md`: doanh nghiệp, lao động, quản trị
+
+Chỉ dẫn điều có trong tệp hoặc vừa tra được; ghi rõ khi chưa đối chiếu bản gốc.
 
 ## Bàn giao
 

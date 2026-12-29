@@ -33,6 +33,10 @@ An toàn cho mình, gọi 115 và 113 nếu va chạm giao thông, sơ cứu, gi
 
 Trước khi cẩu, xe ben, cần bơm làm gần dây: biết cấp điện áp, khoảng cách cho phép, xin cắt điện hoặc rào giới hạn chiều cao, có người cảnh giới. Không tranh thủ lúc vắng. Lỡ chạm dây: người trong xe ở yên, người ngoài lùi xa, gọi điện lực cắt điện; chỉ rời xe khi cháy, nhảy chụm chân, không chạm xe và đất cùng lúc, rồi nhảy lò cò hoặc lết hai chân sát nhau ra xa. Chỉ lại gần khi điện lực xác nhận đã cắt điện.
 
+## Say nắng, sốc nhiệt
+
+Nóng ran kèm lú lẫn, loạng choạng hoặc ngất là cấp cứu: gọi 115 ngay, đưa vào chỗ mát, cởi bớt đồ, dội nước và quạt liên tục, có người ở cạnh. Không cho uống khi không tỉnh táo.
+
 ## Căn cứ pháp lý
 
 - `references/phap-ly-xay-dung.md`: xây dựng, hợp đồng, chất lượng, an toàn
@@ -47,7 +51,13 @@ Khi người dùng có số liệu, lập tệp CSV đúng cột rồi chạy c�
 
 ```text
 python scripts/theo_doi_han.py ho_so.csv --ngay 2027-01-11 --truoc 15 -o theo_doi_han.xlsx
-Cột: ma, noi_dung, nguoi, han, trang_thai (chua/dang/cho_ben_ngoai/xong)   (tùy chọn: nhom, vuong_mac, buoc_tiep)
+Cột: ma, noi_dung, nguoi, han, trang_thai (chua/dang/cho_ben_ngoai/xong/con_han)
+Tùy chọn: nhom, vuong_mac, buoc_tiep
+          muc_do     nguy_hiem (nguy hiểm tính mạng: luôn xếp đầu), cao (hạn tòa, thuế, bảo lãnh...), thuong
+          bao_truoc  số ngày phải làm trước hạn (nộp gia hạn, báo chấm dứt): công cụ xếp theo hạn trừ số ngày này
+          can_truoc  ngày công việc cần kết quả; hạn muộn hơn ngày này thì báo và xếp theo ngày sớm hơn
+          phu_thuoc  mã việc phải xong trước; hạn sớm hơn việc đó thì báo sai trình tự
+con_han = giấy tờ còn hiệu lực, chỉ theo dõi. Ngày làm việc phải đổi ra ngày cụ thể trước khi nhập.
 han để trống: đưa vào danh sách chưa có hạn, không tự đặt hạn.
 ```
 

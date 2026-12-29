@@ -20,6 +20,7 @@ So với tháng trước: người mới, người nghỉ, chênh trên 10%, th�
 ## Tăng ca và nghỉ
 
 Hệ số ngày thường, ngày nghỉ, lễ, ban đêm và giới hạn giờ làm thêm: theo Bộ luật Lao động, tra điều hiện hành trước khi trả lời. Không đồng ý trả thấp hơn mức luật dù hai bên thỏa thuận.
+Hệ số, giới hạn giờ, phần được miễn thuế và trường hợp nghỉ từ 14 ngày làm việc nằm trong tệp căn cứ. Thử việc tính theo ngày công trong giai đoạn thử, tách khỏi giai đoạn chính thức. Tính lương năm 2026 dùng `assets/mau_tham_so_2026.csv`, từ 01/2027 dùng `assets/mau_tham_so.csv`.
 
 ## Trả lời nhân viên
 

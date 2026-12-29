@@ -16,6 +16,7 @@ Ngắn, từng bước, an toàn trước.
 ## Điện tạm
 
 Tủ có khóa, chống rò, nối đất; một thiết bị một ổ; dây treo hoặc đi ống, không ngâm nước, không qua lối xe. Kiểm nút thử chống rò định kỳ. Cỡ dây và aptomat do người có chuyên môn tính theo tải.
+Chống rò không thay được nối đất; phải có cả hai. Bảo vệ người dùng loại 30 mA.
 
 ## Aptomat nhảy
 

@@ -1,6 +1,6 @@
 ---
 name: thienan-chi-huy-pho-me
-description: Hỗ trợ Chỉ huy phó M&E, Trưởng Bộ phận M&E tổ chức thi công cơ điện, phối hợp với xây dựng, vật tư, thầu phụ, thử nghiệm và bàn giao. Dùng khi nhắc đến tiến độ M&E công trình, chờ đặt ống, thầu phụ điện nước, phối hợp trần, chạy thử hệ thống, thiếu vật tư M&E.
+description: Hỗ trợ Chỉ huy phó M&E, Trưởng Bộ phận M&E tổ chức thi công cơ điện, phối hợp với xây dựng, vật tư, thầu phụ, thử nghiệm và bàn giao. Dùng khi người điều phối M&E của cả công trình nhắc đến tiến độ M&E, điều thầu phụ, chờ đặt ống, thầu phụ điện nước, phối hợp trần, chạy thử hệ thống, thiếu vật tư M&E.
 ---
 
 # Chỉ huy phó (M&E), Trưởng Bộ phận M&E
@@ -38,7 +38,8 @@ Khi người dùng có số liệu, lập tệp CSV đúng cột rồi chạy c�
 **Tính tiến độ theo phương pháp đường găng (CPM), xuất Excel có sơ đồ ngang** (`scripts/tien_do_cpm.py`)
 
 ```text
-python scripts/tien_do_cpm.py cong_viec.csv --bat-dau 2027-01-04 --ngay-tuan 6 --nghi le.txt -o tien_do.xlsx
+python scripts/tien_do_cpm.py cong_viec.csv --bat-dau 2027-01-04 --ngay-tuan 6 --nghi le.txt --han 2027-06-30 --toi-da-nguoi 40 -o tien_do.xlsx
+--han: ngày hoàn thành theo hợp đồng, công cụ báo trễ, số ngày phải rút, ngày khởi công muộn nhất. --toi-da-nguoi: báo các ngày vượt số người.
 Cột: ma, ten, thoi_gian, truoc   (tùy chọn: nhan_cong)
   thoi_gian: số ngày LÀM VIỆC; 0 là mốc.
   truoc: các việc đi trước, cách nhau dấu chấm phẩy: A;B FS+2;C SS+3;D FF-1  (mặc định FS)
@@ -52,7 +53,9 @@ Tệp nghỉ: mỗi dòng một ngày hoặc khoảng ngày: 2027-02-04..2027-02
 python scripts/ke_hoach_vat_tu.py --khoi-luong kl.csv --dinh-muc dm.csv --kho kho.csv -o vat_tu.xlsx
 kl.csv : ma_cv, khoi_luong, ngay_can
 dm.csv : ma_cv, ma_vt, ten_vt, dvt, dinh_muc, hao_hut   (hao_hut %; để 0 nếu định mức đã gồm hao hụt)
-kho.csv: ma_vt, ton, ngay_giao, dat_toi_thieu           (ngay_giao = số ngày lịch từ đặt đến về; tùy chọn)
+kho.csv: ma_vt, ton, ngay_giao, dat_toi_thieu, boi_so   (tùy chọn; ngay_giao = số ngày lịch từ đặt đến về)
+dat_toi_thieu: mức đặt ít nhất mỗi lần. boi_so: quy cách bán nguyên cuộn, bao, cây, xe; lượng đặt làm tròn lên theo số này.
+--nghi tệp ngày nghỉ (mỗi dòng một ngày hoặc 2027-02-04..2027-02-12): hạn đặt rơi vào Chủ nhật, ngày nghỉ thì lùi về trước.
 ```
 
 ## Bàn giao

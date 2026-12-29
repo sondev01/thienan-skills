@@ -60,5 +60,21 @@
    "--truoc",
    "15"
   ]
+ ],
+ [
+  "thienan-tranh-chap-tu-van-luat",
+  "cham_thanh_toan.py",
+  [
+   "--nop",
+   "2026-11-02",
+   "--han-ngay",
+   "20",
+   "--so-tien",
+   "3850000000",
+   "--lai-ngay",
+   "0.03",
+   "--den",
+   "2026-12-29"
+  ]
  ]
 ]

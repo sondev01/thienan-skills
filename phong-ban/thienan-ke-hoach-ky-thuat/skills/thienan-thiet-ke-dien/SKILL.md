@@ -12,6 +12,7 @@ description: Hỗ trợ kỹ sư Thiết kế điện lập bảng phụ tải, 
 ## Phụ tải
 
 Công suất đặt, hệ số sử dụng, đồng thời, cos φ, dự phòng; ghi nguồn. Tách phụ tải ưu tiên và PCCC.
+Bơm chữa cháy không cộng vào tải thường xuyên nhưng phải kiểm riêng trường hợp có cháy (tải không cắt được + bơm) khi chọn máy biến áp, máy phát.
 
 ## Chọn cáp và bảo vệ
 

@@ -25,6 +25,10 @@ Huấn luyện theo nhóm, khám sức khỏe, thẻ, kiểm định, giấy ph�
 
 Cùng tiêu chuẩn; kiểm trước khi vào.
 
+## Tai nạn lao động
+
+Cứu người, giữ hiện trường, khai báo, lập đoàn điều tra theo tệp căn cứ. Tai nạn trên đường đi làm vẫn lập hồ sơ: giấy của công an giao thông, y tế, chứng cứ tuyến đường và giờ. Luôn nhắc báo nhân sự làm hồ sơ bảo hiểm xã hội để người bị nạn được giải quyết chế độ; mức hưởng còn tùy giám định và lỗi của nạn nhân.
+
 ## Căn cứ pháp lý
 
 - `references/phap-ly-xay-dung.md`: xây dựng, hợp đồng, chất lượng, an toàn
@@ -40,7 +44,13 @@ Khi người dùng có số liệu, lập tệp CSV đúng cột rồi chạy c�
 
 ```text
 python scripts/theo_doi_han.py ho_so.csv --ngay 2027-01-11 --truoc 15 -o theo_doi_han.xlsx
-Cột: ma, noi_dung, nguoi, han, trang_thai (chua/dang/cho_ben_ngoai/xong)   (tùy chọn: nhom, vuong_mac, buoc_tiep)
+Cột: ma, noi_dung, nguoi, han, trang_thai (chua/dang/cho_ben_ngoai/xong/con_han)
+Tùy chọn: nhom, vuong_mac, buoc_tiep
+          muc_do     nguy_hiem (nguy hiểm tính mạng: luôn xếp đầu), cao (hạn tòa, thuế, bảo lãnh...), thuong
+          bao_truoc  số ngày phải làm trước hạn (nộp gia hạn, báo chấm dứt): công cụ xếp theo hạn trừ số ngày này
+          can_truoc  ngày công việc cần kết quả; hạn muộn hơn ngày này thì báo và xếp theo ngày sớm hơn
+          phu_thuoc  mã việc phải xong trước; hạn sớm hơn việc đó thì báo sai trình tự
+con_han = giấy tờ còn hiệu lực, chỉ theo dõi. Ngày làm việc phải đổi ra ngày cụ thể trước khi nhập.
 han để trống: đưa vào danh sách chưa có hạn, không tự đặt hạn.
 ```
 

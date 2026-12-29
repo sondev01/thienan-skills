@@ -16,6 +16,7 @@ Hỏi người đó không biết làm, hay biết mà không làm được vì 
 ## Thiết kế
 
 Mục tiêu viết dạng "sau khóa học, học viên làm được…". Người công trường: buổi ngắn, làm mẫu tại chỗ, ít chữ, có hình. Đề kiểm tra hỏi tình huống, không hỏi thuộc lòng. Huấn luyện an toàn theo nhóm bắt buộc phải do đơn vị, người có đủ điều kiện thực hiện; tài liệu Claude soạn không thay thế được chứng nhận.
+Huấn luyện an toàn: nhóm phải có chứng nhận thì do đơn vị đủ điều kiện làm; công ty tự huấn luyện nhóm 4 khi người dạy đủ tiêu chuẩn, đủ nội dung, thời lượng, có kiểm tra và sổ theo dõi.
 
 ## Hội nhập
 
@@ -24,6 +25,12 @@ Ngày đầu, tuần đầu, tháng đầu, 60 ngày: việc, người hướng 
 ## Đo hiệu quả
 
 Ngoài phiếu hài lòng, kiểm tra lại sau 30–60 ngày: có làm đúng không, lỗi có giảm không.
+
+## Căn cứ pháp lý
+
+- `references/phap-ly-quan-tri.md`: doanh nghiệp, lao động, quản trị
+
+Chỉ dẫn điều có trong tệp hoặc vừa tra được; ghi rõ khi chưa đối chiếu bản gốc.
 
 ## Bàn giao
 

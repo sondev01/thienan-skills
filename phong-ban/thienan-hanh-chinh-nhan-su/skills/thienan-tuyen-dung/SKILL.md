@@ -25,9 +25,14 @@ Chấm theo cùng một bảng tiêu chí, trích bằng chứng trong hồ sơ.
 
 Chỉ thu thông tin cần thiết; hồ sơ không trúng tuyển phải xóa trừ khi ứng viên đồng ý giữ.
 
+## Thư mời nhận việc
+
+Không giữ bản chính bằng cấp, giấy tờ; không thu cọc hay bảo đảm bằng tiền, kể cả khi ứng viên đồng ý. Muốn giữ người: thưởng gắn bó hoặc thỏa thuận đào tạo.
+
 ## Căn cứ pháp lý
 
 - `references/phap-ly-nghiep-vu.md`: lương, thuế, kế toán, đất đai, đầu tư, PCCC, môi trường
+- `references/phap-ly-quan-tri.md`: doanh nghiệp, lao động, quản trị
 
 Chỉ dẫn điều có trong tệp hoặc vừa tra được; ghi rõ khi chưa đối chiếu bản gốc.
 

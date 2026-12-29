@@ -16,6 +16,7 @@ Quy hoạch cấp trên, ranh giới, địa hình, hiện trạng, hạ tầng 
 ## Cân bằng đất
 
 Bảng loại đất, diện tích, tỷ lệ, tổng đúng 100% và đúng ranh. Kiểm: cây xanh, giao thông, hạ tầng kỹ thuật, bãi xe theo quy chuẩn. Phần kinh doanh được tính cho từng phương án.
+Chọn bản quy chuẩn theo ngày dự kiến trình thẩm định, không theo ngày hỏi, và nêu tên bản đó. Tổng các loại đất lệch diện tích ranh thì nêu phần lệch thành một dòng.
 
 ## So phương án
 

@@ -78,7 +78,7 @@ def main():
         if 0 < bh_ < ts[f"ltt_{vung}"]:
             cb.append(f"{m}: lương đóng bảo hiểm thấp hơn lương tối thiểu vùng; kiểm tra lại")
         if bh_ == 0:
-            cb.append(f"{m}: không đóng bảo hiểm; hỏi lý do")
+            cb.append(f"{m}: không đóng bảo hiểm tháng này; xác nhận lý do (nghỉ không lương từ 14 ngày làm việc, hưu trí...)")
         if cong > a.cong_chuan:
             cb.append(f"{m}: công {cong:g} vượt công chuẩn {a.cong_chuan:g}; phần làm thêm phải tính theo hệ số riêng")
         if kh:

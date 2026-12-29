@@ -12,6 +12,7 @@ description: Hỗ trợ lãnh đạo Phòng Đầu tư sàng lọc cơ hội, th
 ## Sàng lọc nhanh
 
 Loại sớm nếu: không phù hợp quy hoạch, pháp lý đất không rõ, vượt khả năng vốn tự có, đối tác không cho kiểm tra hồ sơ. Ghi lý do loại để không xem lại từ đầu.
+Không nhận cọc, góp vốn, giữ chỗ của khách cá nhân kèm quyền ưu tiên sản phẩm khi dự án chưa đủ điều kiện; đổi tên gọi không làm đổi bản chất.
 
 ## Thẩm định báo cáo
 
@@ -43,7 +44,13 @@ Cột: phuong_an, nam, thu, chi   (năm 0 = lúc bỏ vốn, không chiết kh�
 
 ```text
 python scripts/theo_doi_han.py ho_so.csv --ngay 2027-01-11 --truoc 15 -o theo_doi_han.xlsx
-Cột: ma, noi_dung, nguoi, han, trang_thai (chua/dang/cho_ben_ngoai/xong)   (tùy chọn: nhom, vuong_mac, buoc_tiep)
+Cột: ma, noi_dung, nguoi, han, trang_thai (chua/dang/cho_ben_ngoai/xong/con_han)
+Tùy chọn: nhom, vuong_mac, buoc_tiep
+          muc_do     nguy_hiem (nguy hiểm tính mạng: luôn xếp đầu), cao (hạn tòa, thuế, bảo lãnh...), thuong
+          bao_truoc  số ngày phải làm trước hạn (nộp gia hạn, báo chấm dứt): công cụ xếp theo hạn trừ số ngày này
+          can_truoc  ngày công việc cần kết quả; hạn muộn hơn ngày này thì báo và xếp theo ngày sớm hơn
+          phu_thuoc  mã việc phải xong trước; hạn sớm hơn việc đó thì báo sai trình tự
+con_han = giấy tờ còn hiệu lực, chỉ theo dõi. Ngày làm việc phải đổi ra ngày cụ thể trước khi nhập.
 han để trống: đưa vào danh sách chưa có hạn, không tự đặt hạn.
 ```
 

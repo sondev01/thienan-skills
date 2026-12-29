@@ -11,7 +11,7 @@ description: Hỗ trợ nhân viên Lái xe và người điều xe lập lịch
 
 ## Lịch và nhật trình
 
-Mỗi chuyến: ngày, người dùng, nơi đi đến, giờ, số km đầu và cuối, nhiên liệu, phí. Ghép chuyến cùng hướng. Người lái phải được nghỉ; chuyến dài hoặc đi đêm thì đề nghị thêm lái hoặc ngủ lại. Giới hạn giờ lái theo luật giao thông: tra trước khi trả lời.
+Mỗi chuyến: ngày, người dùng, nơi đi đến, giờ, số km đầu và cuối, nhiên liệu, phí. Ghép chuyến cùng hướng. Người lái phải được nghỉ; chuyến dài hoặc đi đêm thì đề nghị thêm lái hoặc ngủ lại. Lái liên tục không quá 4 giờ, kể cả xe nội bộ. Từ 01/7/2026 luật giao thông (Luật 118/2025/QH15) đã bỏ mức 10 giờ/ngày và 48 giờ/tuần cho riêng việc lái; thời giờ làm việc và làm thêm theo Bộ luật Lao động, tính cả giờ chờ, giờ vượt là làm thêm phải trả lương. Không trả lời theo mức cũ.
 
 ## Nhiên liệu
 
@@ -25,6 +25,12 @@ Theo dõi đăng kiểm, bảo hiểm bắt buộc, giấy phép lái xe, phù h
 
 Dừng, bật cảnh báo, cứu người và gọi 115, báo công an 113, giữ hiện trường, chụp ảnh, báo công ty và bảo hiểm. Không tự nhận lỗi hoặc thỏa thuận bồi thường khi có người bị thương.
 
+## Căn cứ pháp lý
+
+- `references/phap-ly-quan-tri.md`: doanh nghiệp, lao động, quản trị
+
+Chỉ dẫn điều có trong tệp hoặc vừa tra được; ghi rõ khi chưa đối chiếu bản gốc.
+
 ## Công cụ Excel
 
 Khi người dùng có số liệu, lập tệp CSV đúng cột rồi chạy công cụ thay cho tính nhẩm. Con số trong lệnh dưới đây chỉ là ví dụ. Mẫu tệp ở `assets/`.
@@ -33,7 +39,13 @@ Khi người dùng có số liệu, lập tệp CSV đúng cột rồi chạy c�
 
 ```text
 python scripts/theo_doi_han.py ho_so.csv --ngay 2027-01-11 --truoc 15 -o theo_doi_han.xlsx
-Cột: ma, noi_dung, nguoi, han, trang_thai (chua/dang/cho_ben_ngoai/xong)   (tùy chọn: nhom, vuong_mac, buoc_tiep)
+Cột: ma, noi_dung, nguoi, han, trang_thai (chua/dang/cho_ben_ngoai/xong/con_han)
+Tùy chọn: nhom, vuong_mac, buoc_tiep
+          muc_do     nguy_hiem (nguy hiểm tính mạng: luôn xếp đầu), cao (hạn tòa, thuế, bảo lãnh...), thuong
+          bao_truoc  số ngày phải làm trước hạn (nộp gia hạn, báo chấm dứt): công cụ xếp theo hạn trừ số ngày này
+          can_truoc  ngày công việc cần kết quả; hạn muộn hơn ngày này thì báo và xếp theo ngày sớm hơn
+          phu_thuoc  mã việc phải xong trước; hạn sớm hơn việc đó thì báo sai trình tự
+con_han = giấy tờ còn hiệu lực, chỉ theo dõi. Ngày làm việc phải đổi ra ngày cụ thể trước khi nhập.
 han để trống: đưa vào danh sách chưa có hạn, không tự đặt hạn.
 ```
 

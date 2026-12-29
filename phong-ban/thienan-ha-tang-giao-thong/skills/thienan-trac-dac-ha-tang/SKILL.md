@@ -24,10 +24,15 @@ Mỗi lớp: tim, mép, cao độ, bề rộng, dốc ngang, theo mật độ đ
 ## Khối lượng
 
 Ghi mặt cắt, khoảng cách, phương pháp. So với số xe chở sau khi quy đổi tơi xốp để tìm bất thường.
+Trắc ngang: trung bình diện tích hai mặt cắt × khoảng cách thật từng đoạn; nhập boc_khoi_luong.py với dai = khoảng cách, rong = diện tích trung bình. Mặt cắt lệch nhiều lần so hai bên thì nghi ghi nhầm, xem sổ gốc, không tự sửa. Hệ số tơi lấy theo thí nghiệm của mỏ; số tạm phải ghi là giả định.
 
 ## Hoàn công
 
 Theo số đo thật, giữ tệp gốc của máy.
+
+## Đo bằng drone
+
+Dùng được khi hợp đồng không loại trừ và giám sát chấp thuận phương pháp trước. Cần điểm khống chế, điểm kiểm tra độc lập, sai số thống nhất, đo đối chứng một khu; kiểm phép bay và vùng cấm.
 
 ## Căn cứ pháp lý
 

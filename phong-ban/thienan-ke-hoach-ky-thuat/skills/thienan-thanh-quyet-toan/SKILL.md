@@ -12,6 +12,7 @@ description: Hỗ trợ kỹ sư thanh quyết toán lập hồ sơ thanh toán 
 ## Hồ sơ đợt
 
 Theo đúng danh mục trong hợp đồng: khối lượng có diễn giải, biên bản nghiệm thu, chứng chỉ vật liệu, bản vẽ hoàn công phần đó, bảng tính giá trị, đề nghị thanh toán. Khối lượng ba nơi phải khớp: diễn giải, biên bản, bảng giá trị. Giữ bằng chứng ngày nộp vì hạn thanh toán tính từ đó.
+Hợp đồng trọn gói: đúng bản vẽ và phạm vi thì thanh toán theo giá trọn gói; đo thực tế ít hơn bảng khối lượng không phải là khai khống, trừ khi hợp đồng nói khác.
 
 ## Bị cắt khối lượng
 
@@ -57,10 +58,12 @@ Ngày nộp không tính vào hạn. Ngày chậm đầu tiên là ngày liền 
 **Sổ thay đổi, phát sinh của dự án** (`scripts/so_thay_doi.py`)
 
 ```text
-python scripts/so_thay_doi.py thay_doi.csv --gia-hd 100000 --ngay 2027-01-11 -o thay_doi.xlsx
+python scripts/so_thay_doi.py thay_doi.csv --gia-hd 100000 --ngay 2027-01-11 --han-thong-bao 7 -o thay_doi.xlsx
+--han-thong-bao: số ngày lịch hợp đồng cho phép thông báo phát sinh. --vai chu_dau_tu khi làm cho chủ đầu tư, tư vấn quản lý dự án.
+--ngan-sach, --rui-ro: in dự báo giá trị cuối và so ngân sách.
 Cột: ma, noi_dung, nguon, ngay, gia_de_nghi, gia_duyet, chi_phi, so_ngay, trang_thai (moi/da_gui/duyet/tu_choi/loi_minh), da_lam (co/khong/mot_phan)
-     (tùy chọn: ngay_thong_bao: ngày đã gửi thông báo bằng văn bản cho chủ đầu tư)
-loi_minh: lỗi của nhà thầu, không đòi được; ghi để biết chi phí, không gửi đi.
+     (tùy chọn: ngay_thong_bao: ngày đã gửi thông báo bằng văn bản cho chủ đầu tư; kha_nang: % khả năng được duyệt, dùng cho dự báo cuối)
+loi_minh: lỗi của nhà thầu, không đòi được; ghi để biết chi phí. Với --vai chu_dau_tu: lỗi của nhà thầu hoặc tư vấn, xem quyền đòi lại.
 ```
 
 ## Bàn giao

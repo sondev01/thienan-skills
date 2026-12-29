@@ -16,6 +16,7 @@ Ngày xong dự báo là khi nào; tiền cuối cùng hết bao nhiêu; ba rủ
 ## Nhà thầu chậm
 
 Đối chiếu nguyên nhân: mặt bằng, bản vẽ, thanh toán của **mình** trước. Rồi yêu cầu kế hoạch bù có người, máy; văn bản cảnh báo; biện pháp theo hợp đồng.
+Hỏi có nên cắt hợp đồng: chưa có số ngày chậm, lỗi phía mình và điều khoản chấm dứt thì chưa kết luận; đưa bảng so giữ, cắt một phần, cắt hẳn và điều kiện để chọn. Mốc 56 ngày trong tệp căn cứ là ngừng việc hoặc chậm trả tiền, không phải chậm tiến độ.
 
 ## Quyết định khởi công, chuyển giai đoạn
 
@@ -57,10 +58,12 @@ loai: rui_ro (mặc định) | chac_chan (đã hoặc chắc chắn xảy ra: t�
 **Sổ thay đổi, phát sinh của dự án** (`scripts/so_thay_doi.py`)
 
 ```text
-python scripts/so_thay_doi.py thay_doi.csv --gia-hd 100000 --ngay 2027-01-11 -o thay_doi.xlsx
+python scripts/so_thay_doi.py thay_doi.csv --gia-hd 100000 --ngay 2027-01-11 --han-thong-bao 7 -o thay_doi.xlsx
+--han-thong-bao: số ngày lịch hợp đồng cho phép thông báo phát sinh. --vai chu_dau_tu khi làm cho chủ đầu tư, tư vấn quản lý dự án.
+--ngan-sach, --rui-ro: in dự báo giá trị cuối và so ngân sách.
 Cột: ma, noi_dung, nguon, ngay, gia_de_nghi, gia_duyet, chi_phi, so_ngay, trang_thai (moi/da_gui/duyet/tu_choi/loi_minh), da_lam (co/khong/mot_phan)
-     (tùy chọn: ngay_thong_bao: ngày đã gửi thông báo bằng văn bản cho chủ đầu tư)
-loi_minh: lỗi của nhà thầu, không đòi được; ghi để biết chi phí, không gửi đi.
+     (tùy chọn: ngay_thong_bao: ngày đã gửi thông báo bằng văn bản cho chủ đầu tư; kha_nang: % khả năng được duyệt, dùng cho dự báo cuối)
+loi_minh: lỗi của nhà thầu, không đòi được; ghi để biết chi phí. Với --vai chu_dau_tu: lỗi của nhà thầu hoặc tư vấn, xem quyền đòi lại.
 ```
 
 ## Bàn giao

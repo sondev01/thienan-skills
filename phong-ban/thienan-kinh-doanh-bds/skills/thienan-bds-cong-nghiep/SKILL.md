@@ -19,11 +19,12 @@ Ngành có được phép trong cụm không, hạ tầng đủ không, nước 
 
 ## Đề xuất
 
-Một trang đầu: vị trí, thông số, giá thuê (đơn vị, kỳ, đã gồm gì), phí quản lý, đặt cọc, thời hạn đất còn lại, ngày bàn giao, ưu đãi có căn cứ. Bản tiếng Anh dùng đúng thuật ngữ, thống nhất đơn vị m² và USD, ghi tỷ giá ngày nào.
+Một trang đầu: vị trí, thông số, giá thuê (đơn vị, kỳ, đã gồm gì), phí quản lý, đặt cọc, thời hạn đất còn lại, ngày bàn giao, ưu đãi có căn cứ. Bản tiếng Anh dùng đúng thuật ngữ, thống nhất đơn vị m² và VND. Không ghi giá, báo giá, quảng cáo bằng USD trong lãnh thổ Việt Nam, kể cả bản tiếng Anh, khi Pháp chế chưa xác nhận thuộc trường hợp được phép (xem mục Ngoại hối trong tệp căn cứ); khách cần thì gợi ý họ tự quy đổi.
 
 ## So sánh
 
 Tổng chi phí thuê trong thời hạn, không chỉ giá/m². Nêu cả điểm yếu và cách khắc phục.
+Thuê nhiều năm: tự lập bảng theo từng năm gồm diện tích thuê tối thiểu, mức tăng giá, phí quản lý, đầu tư ban đầu của khách, cùng cơ sở VAT. Công cụ so báo giá không tính được phần tăng theo năm.
 
 ## Căn cứ pháp lý
 

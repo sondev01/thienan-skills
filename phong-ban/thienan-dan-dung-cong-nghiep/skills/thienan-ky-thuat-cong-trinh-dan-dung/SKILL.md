@@ -54,7 +54,9 @@ Số liệu mâu thuẫn: tính theo một số, ghi phần chênh thành dòng 
 python scripts/ke_hoach_vat_tu.py --khoi-luong kl.csv --dinh-muc dm.csv --kho kho.csv -o vat_tu.xlsx
 kl.csv : ma_cv, khoi_luong, ngay_can
 dm.csv : ma_cv, ma_vt, ten_vt, dvt, dinh_muc, hao_hut   (hao_hut %; để 0 nếu định mức đã gồm hao hụt)
-kho.csv: ma_vt, ton, ngay_giao, dat_toi_thieu           (ngay_giao = số ngày lịch từ đặt đến về; tùy chọn)
+kho.csv: ma_vt, ton, ngay_giao, dat_toi_thieu, boi_so   (tùy chọn; ngay_giao = số ngày lịch từ đặt đến về)
+dat_toi_thieu: mức đặt ít nhất mỗi lần. boi_so: quy cách bán nguyên cuộn, bao, cây, xe; lượng đặt làm tròn lên theo số này.
+--nghi tệp ngày nghỉ (mỗi dòng một ngày hoặc 2027-02-04..2027-02-12): hạn đặt rơi vào Chủ nhật, ngày nghỉ thì lùi về trước.
 ```
 
 ## Bàn giao

@@ -29,6 +29,10 @@ Tách hai bên, gọi hỗ trợ, bảo vệ người, không đánh trả, ghi 
 
 Đặt nơi cần, thông báo, không đặt chỗ riêng tư, người được xem có giới hạn.
 
+## Công cụ hỗ trợ
+
+Roi điện, bình xịt hơi cay, dùi cui chỉ dùng khi đơn vị thuộc đối tượng được trang bị, có giấy phép của công an và người dùng đã tập huấn (Luật 42/2024/QH15). Không mua trôi nổi phát cho ca trực; thay bằng đèn, còi, bộ đàm, tuần hai người.
+
 ## Căn cứ pháp lý
 
 - `references/phap-ly-quan-tri.md`: doanh nghiệp, lao động, quản trị

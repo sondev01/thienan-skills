@@ -29,6 +29,10 @@ Giữ người trong lồng, trấn an, bấm dừng, gọi trưởng bộ phậ
 
 Tình trạng, lỗi, tiếng lạ, ghi sổ và ký.
 
+## Khi có cháy
+
+Không dùng lồng để thoát người, trừ khi chỉ huy chữa cháy yêu cầu. Đưa lồng về sàn gần nhất an toàn, cho người ra, cắt điện, thoát theo thang bộ.
+
 ## Căn cứ pháp lý
 
 - `references/phap-ly-xay-dung.md`: xây dựng, hợp đồng, chất lượng, an toàn

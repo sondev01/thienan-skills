@@ -24,6 +24,7 @@ Danh mục điều kiện, kịch bản, giá trị đo và tiêu chí, người
 ## Bàn giao
 
 Hoàn công, hướng dẫn vận hành, bảo hành, phụ tùng, đào tạo người vận hành, mật khẩu hệ thống bàn giao qua kênh an toàn.
+PCCC: chủ đầu tư tự tổ chức nghiệm thu, khai báo trên hệ thống Cơ sở dữ liệu PCCC và truyền tin báo cháy trước khi hoạt động. Công trình đã thẩm duyệt hoặc nộp hồ sơ trước 01/7/2026: tra quy định chuyển tiếp, hỏi cơ quan PCCC địa phương trước khi chốt, không khẳng định chắc là không còn ai kiểm tra (xem tệp căn cứ).
 
 ## Căn cứ pháp lý
 
@@ -40,7 +41,13 @@ Khi người dùng có số liệu, lập tệp CSV đúng cột rồi chạy c�
 
 ```text
 python scripts/theo_doi_han.py ho_so.csv --ngay 2027-01-11 --truoc 15 -o theo_doi_han.xlsx
-Cột: ma, noi_dung, nguoi, han, trang_thai (chua/dang/cho_ben_ngoai/xong)   (tùy chọn: nhom, vuong_mac, buoc_tiep)
+Cột: ma, noi_dung, nguoi, han, trang_thai (chua/dang/cho_ben_ngoai/xong/con_han)
+Tùy chọn: nhom, vuong_mac, buoc_tiep
+          muc_do     nguy_hiem (nguy hiểm tính mạng: luôn xếp đầu), cao (hạn tòa, thuế, bảo lãnh...), thuong
+          bao_truoc  số ngày phải làm trước hạn (nộp gia hạn, báo chấm dứt): công cụ xếp theo hạn trừ số ngày này
+          can_truoc  ngày công việc cần kết quả; hạn muộn hơn ngày này thì báo và xếp theo ngày sớm hơn
+          phu_thuoc  mã việc phải xong trước; hạn sớm hơn việc đó thì báo sai trình tự
+con_han = giấy tờ còn hiệu lực, chỉ theo dõi. Ngày làm việc phải đổi ra ngày cụ thể trước khi nhập.
 han để trống: đưa vào danh sách chưa có hạn, không tự đặt hạn.
 ```
 

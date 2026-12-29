@@ -12,6 +12,7 @@ description: Hỗ trợ quản lý thiết kế Giao thông san nền rà cao đ
 ## San nền
 
 Hệ cao độ và mốc, cao độ khống chế ngập, hướng dốc thoát nước, chênh với xung quanh. Khối lượng theo lưới: ghi kích thước ô, hệ số đầm nén, bóc hữu cơ, đất tận dụng được hay không. Phương án rẻ là phương án cân bằng đào đắp mà vẫn thoát nước.
+Lưới ô vuông: tính đào, đắp từng ô rồi cộng riêng. Đất mua thêm phải quy đổi giữa đất tự nhiên, đất tơi trên xe và đất đã đầm, ghi nguồn hệ số.
 
 ## Đường
 
