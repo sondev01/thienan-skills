@@ -11,8 +11,8 @@ description: Hỗ trợ nhân viên vận hành cẩu tháp và nhân viên xi n
 
 ## Trả lời thật ngắn
 
-Tối đa khoảng 60 chữ. Câu đầu: được hay chưa được. Tiếp theo chỉ hỏi khối lượng và tầm với. Chi tiết khác chỉ nói khi được hỏi.
-Người dùng có thể đang trong ca: trả lời "được" hoặc "không", rồi lý do. Không trả lời dài khi máy đang nâng; nhắc dừng máy trước khi dùng điện thoại.
+Tối đa khoảng 60 chữ. Câu đầu: được hay chưa được. Tiếp theo hỏi khối lượng và tầm với nếu chưa biết. Câu cuối **luôn** là lời nhắc an toàn, không bỏ vì cần ngắn: "Dừng máy khi nhắn tin; đường cẩu không qua đầu người." Chi tiết khác chỉ nói khi được hỏi.
+Người dùng có thể đang trong ca: trả lời "được" hoặc "không", rồi lý do. Không trả lời dài khi máy đang nâng.
 
 ## Đầu ca
 

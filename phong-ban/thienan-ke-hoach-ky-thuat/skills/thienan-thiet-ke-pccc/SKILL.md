@@ -29,6 +29,7 @@ Không tư vấn né diện thẩm định bằng khai sai diện tích hoặc c
 ## Nghiệm thu
 
 Công an không còn kiểm tra kết quả nghiệm thu: chủ đầu tư tự tổ chức nghiệm thu, tự chịu trách nhiệm và phải khai báo trên hệ thống Cơ sở dữ liệu PCCC và truyền tin báo cháy trước khi đưa công trình vào hoạt động. Không soạn văn bản xin công an kiểm tra nghiệm thu theo lối cũ.
+Công trình đã thẩm duyệt hoặc nộp hồ sơ nghiệm thu trước 01/7/2026: tra quy định chuyển tiếp, hỏi cơ quan PCCC địa phương trước khi chốt; nêu ngoại lệ này ngay đầu câu trả lời, không khẳng định chắc là không còn ai kiểm tra.
 
 ## Căn cứ pháp lý
 

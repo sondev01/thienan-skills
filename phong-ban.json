@@ -65,7 +65,7 @@
       "repo": "thienan-ke-hoach-ky-thuat",
       "ten": "Phòng Kế hoạch Kỹ thuật",
       "khoi": "Kỹ thuật, vật tư",
-      "commit": "7bc0512917fe6c0fd0f576923eae867ab73e4567"
+      "commit": "25e8bef9579754ece43504a1225054133c3cc35c"
     },
     {
       "repo": "thienan-quan-ly-thiet-ke",
@@ -77,7 +77,7 @@
       "repo": "thienan-thiet-ke-norvis",
       "ten": "Phòng Thiết kế (Norvis)",
       "khoi": "Kỹ thuật, vật tư",
-      "commit": "bce10b09bbc1fa8f1d7720fae0e5d264d36cd82b"
+      "commit": "39e5ddf3780e5582fdb517cbdee452c801b3dcab"
     },
     {
       "repo": "thienan-vat-tu-1",
@@ -125,7 +125,7 @@
       "repo": "thienan-dan-dung-cong-nghiep",
       "ten": "Ban Điều hành dự án Dân dụng và Công nghiệp",
       "khoi": "Dự án, công trường",
-      "commit": "17ccd0c6232bc78896dcd06eeb64aa29c289516c"
+      "commit": "d45e29083cd7411d730f6ded0426d5e508f6cb28"
     },
     {
       "repo": "thienan-ha-tang-giao-thong",

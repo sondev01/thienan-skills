@@ -134,7 +134,7 @@ Gói `thienan-van-hanh-ccn`, phiên bản 0.1.2
 
 ## Phòng Kế hoạch Kỹ thuật
 
-Gói `thienan-ke-hoach-ky-thuat`, phiên bản 0.1.2
+Gói `thienan-ke-hoach-ky-thuat`, phiên bản 0.1.3
 
 | Skill | Dùng khi |
 |---|---|
@@ -167,7 +167,7 @@ Gói `thienan-quan-ly-thiet-ke`, phiên bản 0.1.2
 
 ## Phòng Thiết kế (Norvis)
 
-Gói `thienan-thiet-ke-norvis`, phiên bản 0.1.2
+Gói `thienan-thiet-ke-norvis`, phiên bản 0.1.3
 
 | Skill | Dùng khi |
 |---|---|
@@ -259,7 +259,7 @@ Gói `thienan-tu-van-qlda`, phiên bản 0.1.2
 
 ## Ban Điều hành dự án Dân dụng và Công nghiệp
 
-Gói `thienan-dan-dung-cong-nghiep`, phiên bản 0.1.2
+Gói `thienan-dan-dung-cong-nghiep`, phiên bản 0.1.3
 
 | Skill | Dùng khi |
 |---|---|

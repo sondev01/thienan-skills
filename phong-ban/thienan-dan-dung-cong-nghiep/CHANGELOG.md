@@ -1,5 +1,9 @@
 # Nhật ký thay đổi
 
+## 0.1.3 (29/12/2026)
+
+- Vận hành cẩu tháp: trả lời ngắn nhưng luôn kèm lời nhắc an toàn.
+
 ## 0.1.2 (29/12/2026)
 
 - Sửa theo 426 câu hỏi thử của cả 23 phòng: bổ sung quy trình còn thiếu ở nhiều vị trí, cập nhật quy định về thuế, hóa đơn, giao dịch liên kết, PCCC, giờ lái xe, đất đai, ngoại hối.
