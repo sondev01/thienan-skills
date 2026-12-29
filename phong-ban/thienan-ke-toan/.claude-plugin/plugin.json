@@ -1,0 +1,13 @@
+{
+  "name": "thienan-ke-toan",
+  "version": "0.1.0",
+  "description": "Skill theo vị trí của Phòng Kế toán: 4 skill nghiệp vụ và 1 skill ghi góp ý.",
+  "author": {
+    "name": "Phòng Kế toán"
+  },
+  "keywords": [
+    "thienan",
+    "ke-toan",
+    "vietnam"
+  ]
+}

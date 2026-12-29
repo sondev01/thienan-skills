@@ -1,0 +1,143 @@
+{
+  "chu_so_huu": "sondev01",
+  "phong_ban": [
+    {
+      "repo": "thienan-ban-giam-doc",
+      "ten": "Ban Giám đốc",
+      "khoi": "Điều hành",
+      "commit": "aba62006f96d122aa287db1bb215af092b877a8b"
+    },
+    {
+      "repo": "thienan-tro-ly-thu-ky",
+      "ten": "Ban Trợ lý, Thư ký",
+      "khoi": "Điều hành",
+      "commit": "f53f4771be30f6a9d0195eb761194030d039f3c9"
+    },
+    {
+      "repo": "thienan-hanh-chinh-nhan-su",
+      "ten": "Phòng Hành chính Nhân sự",
+      "khoi": "Văn phòng",
+      "commit": "43ab9020a0cd1f36a57600ec7fd34dddcd013fbe"
+    },
+    {
+      "repo": "thienan-phap-che",
+      "ten": "Phòng Pháp chế",
+      "khoi": "Văn phòng",
+      "commit": "230544b85fd68c88f19b5ba04ba86c369ed3a6db"
+    },
+    {
+      "repo": "thienan-ke-toan",
+      "ten": "Phòng Kế toán",
+      "khoi": "Văn phòng",
+      "commit": "8e66b777739021f9ec13f703a22a3b2313f6ce96"
+    },
+    {
+      "repo": "thienan-tai-chinh",
+      "ten": "Phòng Tài chính",
+      "khoi": "Văn phòng",
+      "commit": "0bc15e668958e6ddaba1d44b6535257af022ab7f"
+    },
+    {
+      "repo": "thienan-dau-tu",
+      "ten": "Phòng Đầu tư",
+      "khoi": "Đầu tư, kinh doanh",
+      "commit": "f1387c5bd7d1c8c0631fae763e0f437f58d4632d"
+    },
+    {
+      "repo": "thienan-quan-ly-dat-dai",
+      "ten": "Phòng Quản lý Đất đai",
+      "khoi": "Đầu tư, kinh doanh",
+      "commit": "5cef6bdf1a04482c0117b4fb3c71f6540e0f733d"
+    },
+    {
+      "repo": "thienan-kinh-doanh-bds",
+      "ten": "Phòng Kinh doanh Bất động sản",
+      "khoi": "Đầu tư, kinh doanh",
+      "commit": "3f414028d249e15ec1f13e285296b88fca8e08f4"
+    },
+    {
+      "repo": "thienan-van-hanh-ccn",
+      "ten": "Ban vận hành CCN",
+      "khoi": "Đầu tư, kinh doanh",
+      "commit": "6178c13dc2ea21d198f9db6fd874b6a4066dfe62"
+    },
+    {
+      "repo": "thienan-ke-hoach-ky-thuat",
+      "ten": "Phòng Kế hoạch Kỹ thuật",
+      "khoi": "Kỹ thuật, vật tư",
+      "commit": "4c9f39d13cac9c7a3140db525af4342e94a14359"
+    },
+    {
+      "repo": "thienan-quan-ly-thiet-ke",
+      "ten": "Phòng Quản lý Thiết kế",
+      "khoi": "Kỹ thuật, vật tư",
+      "commit": "8aaaf3398320dab09125cdec93766a63943e868c"
+    },
+    {
+      "repo": "thienan-thiet-ke-norvis",
+      "ten": "Phòng Thiết kế (Norvis)",
+      "khoi": "Kỹ thuật, vật tư",
+      "commit": "2385fb17134137a2371a3d4fa27f96a2847f9aa4"
+    },
+    {
+      "repo": "thienan-vat-tu-1",
+      "ten": "Phòng Vật tư số 1",
+      "khoi": "Kỹ thuật, vật tư",
+      "commit": "71811fa7da37a91bf9b689047b9d5277508ae17c"
+    },
+    {
+      "repo": "thienan-vat-tu-2",
+      "ten": "Phòng Vật tư số 2",
+      "khoi": "Kỹ thuật, vật tư",
+      "commit": "5f00438451fd749f3567515805417990659ebe12"
+    },
+    {
+      "repo": "thienan-van-phong-du-an",
+      "ten": "Bộ phận Văn phòng dự án",
+      "khoi": "Dự án, công trường",
+      "commit": "e904e3efa44d30d9866096c6be635d7f8b7bd6f6"
+    },
+    {
+      "repo": "thienan-quan-ly-du-an",
+      "ten": "Phòng Quản lý Dự án",
+      "khoi": "Dự án, công trường",
+      "commit": "194dc1482c59299de8478f6d2cf60064e1da4d30"
+    },
+    {
+      "repo": "thienan-quan-ly-du-an-so-1",
+      "ten": "Phòng Quản lý dự án số 1",
+      "khoi": "Dự án, công trường",
+      "commit": "fb641f4dfe7f5fab17e2a29b3e9e006e2bec2cfc"
+    },
+    {
+      "repo": "thienan-tu-van-giam-sat",
+      "ten": "Đoàn Tư vấn Giám sát",
+      "khoi": "Dự án, công trường",
+      "commit": "79a3877e3610aeadad5828c946c632124811c289"
+    },
+    {
+      "repo": "thienan-tu-van-qlda",
+      "ten": "Đoàn Tư vấn Quản lý dự án",
+      "khoi": "Dự án, công trường",
+      "commit": "e465c385c442d1af18b79db6ea5a6e781d66bf0b"
+    },
+    {
+      "repo": "thienan-dan-dung-cong-nghiep",
+      "ten": "Ban Điều hành dự án Dân dụng và Công nghiệp",
+      "khoi": "Dự án, công trường",
+      "commit": "3f15f028ae886723a38c2cd2e334804d1c613a8a"
+    },
+    {
+      "repo": "thienan-ha-tang-giao-thong",
+      "ten": "Ban Điều hành Dự án Hạ tầng giao thông",
+      "khoi": "Dự án, công trường",
+      "commit": "a14677d19f2cc083ae883a33c358547e19aebbc9"
+    },
+    {
+      "repo": "thienan-an-ninh-an-toan",
+      "ten": "Phòng An ninh và An toàn",
+      "khoi": "Dự án, công trường",
+      "commit": "45fc6fc845dada6d9650e00cd14d6fad5a75554f"
+    }
+  ]
+}

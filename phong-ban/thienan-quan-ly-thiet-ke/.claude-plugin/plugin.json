@@ -1,0 +1,13 @@
+{
+  "name": "thienan-quan-ly-thiet-ke",
+  "version": "0.1.0",
+  "description": "Skill theo vị trí của Phòng Quản lý Thiết kế: 4 skill nghiệp vụ và 1 skill ghi góp ý.",
+  "author": {
+    "name": "Phòng Quản lý Thiết kế"
+  },
+  "keywords": [
+    "thienan",
+    "quan-ly-thiet-ke",
+    "vietnam"
+  ]
+}

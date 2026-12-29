@@ -1,0 +1,24 @@
+[
+ [
+  "thienan-ky-su-me-qlda",
+  "theo_doi_han.py",
+  [
+   "assets/mau_ho_so.csv",
+   "--ngay",
+   "2027-01-11",
+   "--truoc",
+   "15"
+  ]
+ ],
+ [
+  "thienan-ky-su-me-qlda",
+  "so_sanh_bao_gia.py",
+  [
+   "assets/mau_bao_gia.csv",
+   "--dieu-kien",
+   "assets/mau_dieu_kien.csv",
+   "--lai-suat",
+   "9"
+  ]
+ ]
+]

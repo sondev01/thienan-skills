@@ -1,0 +1,35 @@
+[
+ [
+  "thienan-truong-phong-dat-dai",
+  "theo_doi_han.py",
+  [
+   "assets/mau_ho_so.csv",
+   "--ngay",
+   "2027-01-11",
+   "--truoc",
+   "15"
+  ]
+ ],
+ [
+  "thienan-chuyen-vien-gpmb",
+  "theo_doi_han.py",
+  [
+   "assets/mau_ho_so.csv",
+   "--ngay",
+   "2027-01-11",
+   "--truoc",
+   "15"
+  ]
+ ],
+ [
+  "thienan-nhan-vien-gpmb",
+  "theo_doi_han.py",
+  [
+   "assets/mau_ho_so.csv",
+   "--ngay",
+   "2027-01-11",
+   "--truoc",
+   "15"
+  ]
+ ]
+]

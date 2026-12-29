@@ -1,0 +1,13 @@
+{
+  "name": "thienan-hanh-chinh-nhan-su",
+  "version": "0.1.0",
+  "description": "Skill theo vị trí của Phòng Hành chính Nhân sự: 13 skill nghiệp vụ và 1 skill ghi góp ý.",
+  "author": {
+    "name": "Phòng Hành chính Nhân sự"
+  },
+  "keywords": [
+    "thienan",
+    "hanh-chinh-nhan-su",
+    "vietnam"
+  ]
+}

@@ -1,0 +1,35 @@
+[
+ [
+  "thienan-truong-phong-an-ninh-an-toan",
+  "theo_doi_han.py",
+  [
+   "assets/mau_ho_so.csv",
+   "--ngay",
+   "2027-01-11",
+   "--truoc",
+   "15"
+  ]
+ ],
+ [
+  "thienan-an-toan-lao-dong-phong",
+  "theo_doi_han.py",
+  [
+   "assets/mau_ho_so.csv",
+   "--ngay",
+   "2027-01-11",
+   "--truoc",
+   "15"
+  ]
+ ],
+ [
+  "thienan-an-toan-lao-dong-phong",
+  "theo_doi_thiet_bi.py",
+  [
+   "assets/mau_thiet_bi.csv",
+   "--dieu-dong",
+   "assets/mau_dieu_dong.csv",
+   "--hom-nay",
+   "2027-01-05"
+  ]
+ ]
+]
