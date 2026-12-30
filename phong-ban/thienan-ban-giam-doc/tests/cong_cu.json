@@ -1,6 +1,25 @@
 [
  [
   "thienan-giam-doc",
+  "ban_tin.py",
+  [
+   "assets/mau_so_dieu_hanh.xlsx",
+   "--ngay",
+   "2027-01-11"
+  ]
+ ],
+ [
+  "thienan-giam-doc",
+  "gop_so.py",
+  [
+   "assets/mau_so_dieu_hanh.xlsx",
+   "assets/mau_gop.json",
+   "--ngay",
+   "2027-01-11"
+  ]
+ ],
+ [
+  "thienan-giam-doc",
   "danh_muc.py",
   [
    "assets/mau_cong_trinh.csv"

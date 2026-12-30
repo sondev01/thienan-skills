@@ -1,0 +1,80 @@
+{
+ "phong_can_nop": [
+  "Phòng Kế toán",
+  "Phòng QS",
+  "Ban Điều hành",
+  "Phòng Pháp chế"
+ ],
+ "dong": [
+  {
+   "trang": "Công trình",
+   "phong": "Phòng QS",
+   "nguon": "QS thang 12.xlsx, trang Tổng hợp, dòng 6",
+   "ngay_chot": "2027-01-08",
+   "don_vi": "tỷ đồng",
+   "du_lieu": {
+    "Công trình": "Nhà xưởng E",
+    "Loại": "Nhận thầu",
+    "Giá hợp đồng": 50,
+    "Giá vốn kế hoạch": 45,
+    "Ước chi còn lại": 18,
+    "Đã nghiệm thu": 27
+   }
+  },
+  {
+   "trang": "Công trình",
+   "phong": "Phòng Kế toán",
+   "nguon": "Cong no T12.xlsx, trang 131, dòng 14",
+   "ngay_chot": "2027-01-09",
+   "don_vi": "đồng",
+   "du_lieu": {
+    "Công trình": "Nhà xưởng E",
+    "Chi phí đã chi": 26500000000,
+    "Đã thu": 25000000000,
+    "Đã nghiệm thu": 24000000000
+   }
+  },
+  {
+   "trang": "Công trình",
+   "phong": "Ban Điều hành",
+   "nguon": "Bao cao tuan 1.docx, bảng 1",
+   "ngay_chot": "2027-01-08",
+   "du_lieu": {
+    "Công trình": "Nhà xưởng E",
+    "% kế hoạch": 60,
+    "% thực tế": 58,
+    "An toàn, chất lượng": "Tốt",
+    "Pháp lý": "Đủ",
+    "Nguồn lực": "Đủ",
+    "Người phụ trách": "Chỉ huy trưởng E"
+   }
+  },
+  {
+   "trang": "Thu chi",
+   "phong": "Phòng Kế toán",
+   "nguon": "Ke hoach thu chi T1.xlsx, dòng 9",
+   "ngay_chot": "2027-01-09",
+   "don_vi": "triệu đồng",
+   "du_lieu": {
+    "Ngày": "2027-01-20",
+    "Thu/Chi": "Chi",
+    "Nội dung": "Trả nhà cung cấp thép",
+    "Công trình": "Nhà xưởng E",
+    "Số tiền": 7000,
+    "Chắc chắn": "Có",
+    "Đã xong": "Không"
+   }
+  },
+  {
+   "trang": "Cài đặt",
+   "phong": "Phòng Kế toán",
+   "nguon": "So quy 09.01.xlsx, ô F40",
+   "ngay_chot": "2027-01-09",
+   "don_vi": "triệu đồng",
+   "du_lieu": {
+    "Mục": "Số dư tiền",
+    "Giá trị": 12000
+   }
+  }
+ ]
+}

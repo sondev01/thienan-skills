@@ -1,5 +1,11 @@
 # Nhật ký thay đổi
 
+## 0.1.3 (30/12/2026)
+
+- Giám đốc: thành trợ lý riêng, phủ 11 nhóm quyết định, đánh giá và chấm điểm dự án, sổ quyết định có ngày xem lại.
+- Thêm sổ điều hành mẫu, công cụ lập bản tin, bot Zalo nhắc việc mỗi sáng và hướng dẫn bật Claude Duet.
+- Ghép tệp các phòng gửi vào sổ điều hành: giữ nguồn từng ô, chỗ lệch để riêng chờ xác nhận.
+
 ## 0.1.2 (29/12/2026)
 
 - Sửa theo 426 câu hỏi thử của cả 23 phòng: bổ sung quy trình còn thiếu ở nhiều vị trí, cập nhật quy định về thuế, hóa đơn, giao dịch liên kết, PCCC, giờ lái xe, đất đai, ngoại hối.
@@ -13,4 +19,4 @@
 
 ## 0.1.0 (29/12/2026)
 
-- Bản đầu: 2 skill theo vị trí, 1 skill góp ý, 4 công cụ Excel.
+- Bản đầu: 2 skill theo vị trí, 1 skill góp ý, 6 công cụ Excel.

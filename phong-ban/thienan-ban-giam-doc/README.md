@@ -4,7 +4,7 @@
 
 | Vị trí | Skill | Công cụ Excel |
 |---|---|---|
-| Giám đốc | `thienan-giam-doc` | danh_muc, dong_tien, dau_tu |
+| Giám đốc | `thienan-giam-doc` | ban_tin, gop_so, danh_muc, dong_tien, dau_tu |
 | Phó Giám đốc | `thienan-pho-giam-doc` | chi_dao |
 | Cả phòng | `thienan-gop-y-ban-giam-doc` | |
 

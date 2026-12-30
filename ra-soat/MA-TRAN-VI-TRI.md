@@ -1,6 +1,6 @@
 # Ma trận rà soát skill theo vị trí
 
-Tổng hợp **23 phòng, 142 skill, 151 tình huống, 0 skill chưa có tình huống ánh xạ**. Có 145 mục quy định cần rà soát tính theo phòng.
+Tổng hợp **23 phòng, 142 skill, 156 tình huống, 0 skill chưa có tình huống ánh xạ**. Có 146 mục quy định cần rà soát tính theo phòng.
 
 Tạo bằng `node tools/ra_soat_skill.mjs --ghi`. Nguồn là bản phát hành trong `phong-ban/`. Chức danh và nghiệp vụ lấy từ README của từng gói, chưa được xác nhận bằng danh sách nhân sự chính thức.
 
@@ -8,11 +8,11 @@ Cột tình huống là số dòng có tên skill chính xác hoặc biệt danh
 
 ## Ban Giám đốc
 
-3 skill · 4 tình huống · 0 skill chưa có tình huống ánh xạ.
+3 skill · 9 tình huống · 0 skill chưa có tình huống ánh xạ.
 
 | Vị trí theo README | Skill | Số tình huống |
 |---|---|---:|
-| Giám đốc | [thienan-giam-doc](../phong-ban/thienan-ban-giam-doc/skills/thienan-giam-doc/SKILL.md) | 2 |
+| Giám đốc | [thienan-giam-doc](../phong-ban/thienan-ban-giam-doc/skills/thienan-giam-doc/SKILL.md) | 7 |
 | Cả phòng | [thienan-gop-y-ban-giam-doc](../phong-ban/thienan-ban-giam-doc/skills/thienan-gop-y-ban-giam-doc/SKILL.md) | 1 |
 | Phó Giám đốc | [thienan-pho-giam-doc](../phong-ban/thienan-ban-giam-doc/skills/thienan-pho-giam-doc/SKILL.md) | 1 |
 
@@ -22,7 +22,8 @@ Cột tình huống là số dòng có tên skill chính xác hoặc biệt danh
 - Lĩnh vực phân công cho từng Phó Giám đốc
 - Danh mục công trình đang theo dõi
 - Ngưỡng báo động lỗ, chậm tiến độ, thiếu tiền
-- Lịch giao ban, ngày nhận báo cáo
+- Lịch giao ban
+- Phòng phải nộp báo cáo mỗi kỳ, ngày nộp
 - Biểu mẫu công ty đang dùng (tên, mã số)
 
 ## Ban Trợ lý, Thư ký

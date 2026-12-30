@@ -8,7 +8,8 @@ Người phụ trách phòng điền. Ô còn "(chưa có)" thì skill phải h�
 | Lĩnh vực phân công cho từng Phó Giám đốc | (chưa có) | |
 | Danh mục công trình đang theo dõi | (chưa có) | |
 | Ngưỡng báo động lỗ, chậm tiến độ, thiếu tiền | (chưa có) | |
-| Lịch giao ban, ngày nhận báo cáo | (chưa có) | |
+| Lịch giao ban | (chưa có) | |
+| Phòng phải nộp báo cáo mỗi kỳ, ngày nộp | (chưa có) | |
 | Biểu mẫu công ty đang dùng (tên, mã số) | (chưa có) | |
 
 ## Bài học đã duyệt
