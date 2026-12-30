@@ -3,3 +3,4 @@ dist/
 .tu-cam.txt
 /*.xlsx
 .venv/
+.idea/
