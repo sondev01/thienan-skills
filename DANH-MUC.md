@@ -4,11 +4,11 @@ Tệp do `tools/cap_nhat.py` tạo, không sửa tay.
 
 ## Ban Giám đốc
 
-Gói `thienan-ban-giam-doc`, phiên bản 0.1.3
+Gói `thienan-ban-giam-doc`, phiên bản 0.1.4
 
 | Skill | Dùng khi |
 |---|---|
-| `thienan-giam-doc` | Giám đốc hỏi hôm nay cần quyết gì, công trình nào lỗ, chậm, chấm điểm dự án, tiền đủ đến khi nào, gửi nhiều tệp báo cáo của các phòng nhờ tổng hợp, có nên ký, nhận thầu, đầu tư, mua máy, thay nhà thầu, kiện đòi nợ, lập bản tin sáng, cài trợ lý Duet hoặc bot Zalo nhắc việc |
+| `thienan-giam-doc` | Giám đốc hỏi hôm nay cần quyết gì, công trình nào lỗ, chậm, chấm điểm dự án, tiền đủ đến khi nào, khách nào nợ lâu, phát sinh nào chưa ký, gửi tệp hoặc link thư mục báo cáo của các phòng nhờ tổng hợp, lập thư mục báo cáo, có nên ký, nhận thầu, đầu tư, mua máy, thay nhà thầu, kiện đòi nợ, lập bản tin sáng, cài trợ lý Duet hoặc bot Zalo nhắc việc |
 | `thienan-gop-y-ban-giam-doc` | người dùng nói ghi góp ý, câu trả lời sai rồi, phòng mình không làm như vậy, lần sau nhớ làm thế này, làm theo mẫu của tôi, hoặc đồng ý ghi góp ý sau khi sửa kết quả |
 | `thienan-pho-giam-doc` | Phó Giám đốc nhắc đến họp giao ban khối, đôn đốc các phòng, việc quá hạn, tranh chấp trách nhiệm giữa phòng ban, ủy quyền ký, hoặc chuẩn bị báo cáo Giám đốc |
 

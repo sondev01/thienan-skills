@@ -1,0 +1,18 @@
+[
+ {
+  "nhom": "An toàn",
+  "ket_luan": "Giàn giáo tầng 8 Chung cư B bị võng, đang có người làm bên dưới.",
+  "de_xuat": "Dừng thi công khu vực này hôm nay, chỉ mở lại khi có biên bản kiểm tra đạt.",
+  "can_cu": "Báo cáo tuần Ban Điều hành, chốt 08/01/2027",
+  "han": "2027-01-11",
+  "nguoi_lam": "Trưởng ban Điều hành"
+ },
+ {
+  "nhom": "Lãi lỗ",
+  "ket_luan": "Chung cư B dự báo lỗ 7.000 triệu khi hoàn thành.",
+  "de_xuat": "QS và Ban Điều hành trình phương án giảm chi phần còn lại.",
+  "can_cu": "ban_tin.py; QS tháng 12, trang Tổng hợp, chốt 08/01/2027",
+  "han": "2027-01-15",
+  "nguoi_lam": "Trưởng phòng QS"
+ }
+]

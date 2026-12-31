@@ -2,10 +2,12 @@
 """Đọc sổ điều hành, chấm điểm công trình, dò tiền thiếu, lập bản tin Giám đốc.
 
 python ban_tin.py so_dieu_hanh.xlsx --ngay 2027-01-11 -o ban_tin.xlsx
-Sổ: tệp .xlsx tải từ Google Sheet, theo mẫu assets/mau_so_dieu_hanh.xlsx (trang Công trình, Thu chi, Việc giao, Hạn, Quyết định, Cài đặt).
+Sổ: tệp .xlsx tải từ thư mục Google Drive hoặc gửi kèm, theo mẫu assets/mau_so_dieu_hanh.xlsx (trang Công trình, Thu chi, Việc giao, Hạn, Quyết định, Cài đặt).
 Đọc sổ qua kết nối Google Sheets thì lưu thành .json: {"Công trình": [[tiêu đề...], [dòng 1...], ...], "Thu chi": [...]} rồi chạy như trên.
 Điểm 100 chỉ dùng cho công trình nhận thầu. Thiếu một tiêu chí thì không chấm. Số quá cũ thì ghi SỐ CŨ, không kết luận.
 Không có --ngay thì lấy hôm nay. Mức báo động lấy ở trang Cài đặt.
+Sổ có thêm trang Công nợ, Phát sinh, Việc sắp tới, Nhân sự chủ chốt, "Vật tư, mua sắm", Chỉ tiêu phòng thì báo thêm các phần đó; chưa có thì nói là chưa có số.
+Phân tích xong: lập ket_luan.json theo mẫu assets/mau_ket_luan.json rồi chạy lại, thêm --ket-luan ket_luan.json --ghi-vao so_dieu_hanh.xlsx, để ghi trang Kết luận vào sổ cho Duet báo cáo.
 """
 import argparse
 import datetime as dt
@@ -14,11 +16,12 @@ import re
 
 from openpyxl import Workbook, load_workbook
 
+from theo_doi_them import KET_LUAN, MUC_THEM, TRANG_THEM, doc_ket_luan, ghi_ket_luan, tat_ca
 from xlsx_chung import NEN_CANH_BAO, NEN_NHAP, NEN_NHOM, LoiDuLieu, an_toan, chay, chuan_hoa, ghi_hang, hang_tieu_de, luu, ngay, tieu_de, trang_in
 
 TRANG = ("cong_trinh", "thu_chi", "viec_giao", "han", "quyet_dinh", "cai_dat")
 MAC_DINH = {"muc_tien_toi_thieu": 0, "cham_vang": 5, "cham_do": 10, "so_lieu_cu_sau_ngay": 10, "nhac_truoc_ngay": 3,
-            "nhac_truoc_han_hop_dong_ngay": 14, "so_viec_toi_da_moi_tin": 5, "xem_tien_truoc_ngay": 30, "gio_gui_zalo": 7}
+            "nhac_truoc_han_hop_dong_ngay": 14, "so_viec_toi_da_moi_tin": 5, "xem_tien_truoc_ngay": 30, "gio_gui_zalo": 7, **MUC_THEM}
 
 TAT = {"cc": "chung_cu", "nx": "nha_xuong", "bv": "benh_vien", "kcn": "khu_cong_nghiep", "ccn": "cum_cong_nghiep", "kdc": "khu_dan_cu", "kdt": "khu_do_thi", "th": "truong_hoc"}
 
@@ -39,7 +42,7 @@ def doc_so(f):
     kq = {}
     for ten, hang in goc.items():
         k = chuan_hoa(ten)
-        if k not in TRANG + ("can_xac_nhan",) or not hang:
+        if k not in TRANG + tuple(TRANG_THEM) + ("can_xac_nhan", "ket_luan") or not hang:
             continue
         cot = [chuan_hoa(c) for c in hang[0]]
         kq[k] = [{"_hang": i, **{c: r[j] if j < len(r) else None for j, c in enumerate(cot) if c}}
@@ -110,7 +113,7 @@ def cai_dat(ds, r):
             k[m] = c(d, "gia_tri")
         elif m:
             v = r.so(d, "gia_tri", "Cài đặt")
-            if v is not None and v <= 0 and m in MAC_DINH and m != "muc_tien_toi_thieu":
+            if v is not None and v <= 0 and m in MAC_DINH and m not in ("muc_tien_toi_thieu", "san_luong_can_moi_thang"):
                 r.loi.append(f"Cài đặt dòng {d['_hang']}: phải lớn hơn 0, đang dùng mức mặc định {MAC_DINH[m]}")
             elif v is not None:
                 k[m] = v
@@ -329,18 +332,32 @@ def main():
     p.add_argument("so")
     p.add_argument("--ngay")
     p.add_argument("--thu-tre", type=int, default=14, help="số ngày trễ giả định của mọi khoản thu sắp tới")
+    p.add_argument("--ket-luan", help="tệp .json các kết luận đã phân tích")
+    p.add_argument("--ghi-vao", help="sổ .xlsx để ghi trang Kết luận vào")
     p.add_argument("-o", "--out", default="ban_tin.xlsx")
     a = p.parse_args()
     nay = ngay(a.ngay, "--ngay") if a.ngay else dt.date.today()
+    if bool(a.ket_luan) != bool(a.ghi_vao):
+        raise LoiDuLieu("--ket-luan và --ghi-vao phải đi cùng nhau")
+    if a.ket_luan:
+        wb = load_workbook(a.ghi_vao)
+        so_kl = ghi_ket_luan(wb, a.ket_luan, nay)
+        luu(wb, a.ghi_vao)
+        print(f"Đã ghi {so_kl} kết luận vào trang {KET_LUAN} của {a.ghi_vao}\n")
     so_ = doc_so(a.so)
     k, ct, t, viec, loi, tin = phan_tich(so_, nay)
+    r2 = Doc()
+    them = tat_ca(so_, k, nay, r2, ct)
+    loi += [x for x in dict.fromkeys(r2.loi) if x not in loi]
     dv = k.get("don_vi_tien") or "chưa ghi đơn vị"
     xep = {"ĐỎ": 0, "SỐ CŨ": 1, "VÀNG": 2, "CHƯA ĐỦ SỐ": 3, "CHƯA KHỞI CÔNG": 4, "XANH": 5}
     ct.sort(key=lambda x: (xep[x["mau"]], x["diem"] if x["diem"] is not None else 999))
     f = lambda v: "chưa có" if v is None else f"{v:,.0f}"
     print(f"BẢN TIN {nay:%d/%m/%Y} (tiền: {dv})")
-    if any(str(v).startswith("MẪU") for t_ in TRANG[:5] for d in so_[t_] for v in d.values()):
+    if any(str(v).startswith("MẪU") for t_ in TRANG[:5] + tuple(TRANG_THEM) for d in so_.get(t_, []) for v in d.values()):
         print("CẢNH BÁO: sổ còn dòng MẪU là số liệu ví dụ, không dùng để quyết định")
+    for x in doc_ket_luan(so_, nay):
+        print(x)
     print(f"\nVIỆC ĐẾN HẠN: {len(viec)}")
     for x in viec:
         print(" -", x)
@@ -373,6 +390,10 @@ def main():
         print(f" - Quá hạn chưa thu {(nay - n).days} ngày: {nd}, {f(st)}, {ng or 'chưa có người theo'}")
     for n, nd, st, ng in t["qua_chi"]:
         print(f" - Quá hạn chưa trả {(nay - n).days} ngày, đã tính như phải trả hôm nay: {nd}, {f(st)}, {ng or 'chưa có người theo'}")
+    for ten, ds in them:
+        print(f"\n{ten}")
+        for can, x in ds:
+            print(" - " + ("CHÚ Ý: " if can else "") + x)
     for x in loi:
         print("CẢNH BÁO:", x)
     print("\nTIN NHẮC NGẮN\n" + tin)
@@ -397,6 +418,15 @@ def main():
     for i, x in enumerate(loi, len(viec) + 5):
         ghi_hang(w2, i, ["", an_toan("Ô cần sửa: " + x)], nen=NEN_CANH_BAO)
     trang_in(w2)
+    w3 = wb.create_sheet("Theo dõi thêm")
+    tieu_de(w3, "CÔNG NỢ, PHÁT SINH, VIỆC SẮP TỚI, NHÂN SỰ, VẬT TƯ, CÁC PHÒNG", 2)
+    hang_tieu_de(w3, 3, ["Phần", "Nội dung"], [32, 110])
+    i = 4
+    for ten, ds in them:
+        for can, x in ds:
+            ghi_hang(w3, i, [ten.capitalize(), an_toan(x)], nen=NEN_CANH_BAO if can else None)
+            i += 1
+    trang_in(w3)
     luu(wb, a.out)
     print(f"\nĐã ghi {a.out}")
 

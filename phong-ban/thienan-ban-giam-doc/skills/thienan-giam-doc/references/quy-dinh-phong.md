@@ -10,6 +10,8 @@ Người phụ trách phòng điền. Ô còn "(chưa có)" thì skill phải h�
 | Ngưỡng báo động lỗ, chậm tiến độ, thiếu tiền | (chưa có) | |
 | Lịch giao ban | (chưa có) | |
 | Phòng phải nộp báo cáo mỗi kỳ, ngày nộp | (chưa có) | |
+| Tên thư mục Google Drive nhận báo cáo và thư mục Sổ điều hành | (chưa có) | |
+| Sản lượng cần mỗi tháng để nuôi đủ bộ máy | (chưa có) | |
 | Biểu mẫu công ty đang dùng (tên, mã số) | (chưa có) | |
 
 ## Bài học đã duyệt

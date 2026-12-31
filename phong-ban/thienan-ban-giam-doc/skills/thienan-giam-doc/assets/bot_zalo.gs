@@ -105,7 +105,7 @@ function xoaMau() {
   if (ui.alert('Xóa các dòng MẪU', 'Xóa mọi dòng có chữ MẪU ở các trang, trừ Hướng dẫn và Cài đặt?', ui.ButtonSet.YES_NO) !== ui.Button.YES) return;
   var n = 0;
   SpreadsheetApp.getActive().getSheets().forEach(function (s) {
-    if (['cong_trinh', 'thu_chi', 'viec_giao', 'han', 'quyet_dinh'].indexOf(slug(s.getName())) < 0) return;
+    if (['cong_trinh', 'thu_chi', 'viec_giao', 'han', 'quyet_dinh', 'cong_no', 'phat_sinh', 'viec_sap_toi', 'nhan_su_chu_chot', 'vat_tu_mua_sam', 'chi_tieu_phong'].indexOf(slug(s.getName())) < 0) return;
     var o = s.getDataRange().getValues();
     for (var i = o.length - 1; i > 0; i--) {
       if (o[i].some(function (v) { return String(v).indexOf('MẪU') === 0; })) { s.getRange(i + 1, 1, 1, o[0].length).clearContent(); n++; }

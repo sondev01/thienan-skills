@@ -75,6 +75,39 @@
     "Mục": "Số dư tiền",
     "Giá trị": 12000
    }
+  },
+  {
+   "trang": "Công nợ",
+   "phong": "Phòng Kế toán",
+   "nguon": "2027-01-09 Cong no.xlsx, trang 131, dòng 20",
+   "ngay_chot": "2027-01-09",
+   "don_vi": "đồng",
+   "du_lieu": {
+    "Khách nợ": "Chủ đầu tư E",
+    "Công trình": "Nhà xưởng E",
+    "Nội dung": "Thanh toán đợt 3",
+    "Còn nợ": 2000000000,
+    "Ngày đến hạn": "2026-11-30",
+    "Ngày hẹn trả": "2026-12-31",
+    "Người theo dõi": "Kế toán trưởng"
+   }
+  },
+  {
+   "trang": "Phát sinh",
+   "phong": "Phòng QS",
+   "nguon": "2027-01-08 Phat sinh.xlsx, dòng 4",
+   "ngay_chot": "2027-01-08",
+   "don_vi": "triệu đồng",
+   "du_lieu": {
+    "Công trình": "Nhà xưởng E",
+    "Nội dung": "Gia cố nền kho phụ",
+    "Giá đề nghị": 800,
+    "Chi phí đã làm": 650,
+    "Đã làm": "Có",
+    "Trạng thái": "Đã gửi",
+    "Ngày gửi": "2026-12-20",
+    "Người theo dõi": "Trưởng phòng QS"
+   }
   }
  ]
 }

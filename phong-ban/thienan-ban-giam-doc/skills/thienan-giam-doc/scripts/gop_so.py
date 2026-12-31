@@ -7,6 +7,7 @@ nguon ghi tệp, trang, dòng. Số tiền giữ nguyên như tệp gốc, ghi d
 Tên viết tắt (CC, NX) tự hiểu là một; tên khác hẳn thì khai "ten_khac": {"tên trong tệp": "tên trong sổ"}. Nghi vấn trong ghi chú của phòng: thêm mục "hoi": [{"trang", "dong", "noi_dung", "nguon"}].
 Hai phòng lệch nhau, nghi sai đơn vị, tên gần giống, phòng tự ghi đã quyết: không ghi vào sổ, đưa vào trang Cần xác nhận.
 Mục chờ xác nhận của kỳ trước tự chuyển sang; đã rõ thì ghi "da_giai_quyet": ["đoạn chữ trong mục đó"].
+Trang có thể ghép: Công trình, Thu chi, Việc giao, Hạn, Quyết định, Cài đặt, Công nợ, Phát sinh, Việc sắp tới, Nhân sự chủ chốt, "Vật tư, mua sắm", Chỉ tiêu phòng. Sổ cũ thiếu trang nào thì công cụ tự thêm.
 Giám đốc xác nhận rồi thì thêm "xac_nhan": true vào dòng đúng, bỏ dòng sai, chạy lại. Sổ gốc không bị sửa.
 """
 import argparse
@@ -16,24 +17,34 @@ import json
 from copy import copy
 
 from openpyxl import load_workbook
+from openpyxl.utils import get_column_letter
+from openpyxl.worksheet.datavalidation import DataValidation
 
 from ban_tin import Doc, cai_dat, cong_trinh, doc_so, khoa_ten
+from theo_doi_them import KET_LUAN, TRANG_THEM
 from xlsx_chung import NEN_CANH_BAO, LoiDuLieu, an_toan, chay, chuan_hoa, ghi_hang, hang_tieu_de, luu, ngay, trang_in
 
 KHOA = {"cong_trinh": ("cong_trinh",), "thu_chi": ("thu_chi", "noi_dung", "cong_trinh"), "viec_giao": ("noi_dung", "nguoi_lam"),
-        "han": ("loai", "noi_dung", "cong_trinh"), "quyet_dinh": ("can_quyet",), "cai_dat": ("muc",)}
+        "han": ("loai", "noi_dung", "cong_trinh"), "quyet_dinh": ("can_quyet",), "cai_dat": ("muc",),
+        "cong_no": ("khach_no", "cong_trinh", "noi_dung"), "phat_sinh": ("cong_trinh", "noi_dung"), "viec_sap_toi": ("goi_viec",), "nhan_su_chu_chot": ("vi_tri", "noi_lam"), "vat_tu_mua_sam": ("cong_trinh", "noi_dung"),
+        "chi_tieu_phong": ("phong", "chi_tieu")}
+NHAN = {"cong_trinh": "cong_trinh", "cai_dat": "muc", "quyet_dinh": "can_quyet", "viec_sap_toi": "goi_viec", "nhan_su_chu_chot": "vi_tri", "chi_tieu_phong": "chi_tieu"}
 BAT_BUOC = {"cong_trinh": ("cong_trinh",), "thu_chi": ("ngay", "thu_chi", "noi_dung", "so_tien"), "viec_giao": ("noi_dung", "han"),
-            "han": ("noi_dung", "ngay_het_han"), "quyet_dinh": ("can_quyet",), "cai_dat": ("muc", "gia_tri")}
-TIEN = {"cong_trinh": ("gia_hop_dong", "gia_von_ke_hoach", "chi_phi_da_chi", "uoc_chi_con_lai", "da_nghiem_thu", "da_thu"), "thu_chi": ("so_tien",)}
-SO = {"viec_giao": ("so_lan_gia_han",), "han": ("phai_lam_truoc_ngay",)}
+            "han": ("noi_dung", "ngay_het_han"), "quyet_dinh": ("can_quyet",), "cai_dat": ("muc", "gia_tri"),
+            "cong_no": ("khach_no", "con_no"), "phat_sinh": ("cong_trinh", "noi_dung"), "viec_sap_toi": ("goi_viec",), "nhan_su_chu_chot": ("vi_tri",), "vat_tu_mua_sam": ("noi_dung",), "chi_tieu_phong": ("phong", "chi_tieu")}
+TIEN = {"cong_trinh": ("gia_hop_dong", "gia_von_ke_hoach", "chi_phi_da_chi", "uoc_chi_con_lai", "da_nghiem_thu", "da_thu"), "thu_chi": ("so_tien",),
+        "cong_no": ("con_no",), "phat_sinh": ("gia_de_nghi", "chi_phi_da_lam"), "viec_sap_toi": ("gia_tri",)}
+SO = {"viec_giao": ("so_lan_gia_han",), "han": ("phai_lam_truoc_ngay",), "vat_tu_mua_sam": ("dinh_muc", "thuc_dung", "gia_mua", "gia_so_sanh", "so_bao_gia"), "chi_tieu_phong": ("ke_hoach", "thuc_hien")}
 PCT = ("ke_hoach", "thuc_te")
-NGAY = {"cong_trinh": ("ngay_chot",), "thu_chi": ("ngay",), "viec_giao": ("han",), "han": ("ngay_het_han",), "quyet_dinh": ("han_quyet", "ngay_quyet", "ngay_xem_lai")}
+NGAY = {"cong_trinh": ("ngay_chot",), "thu_chi": ("ngay",), "viec_giao": ("han",), "han": ("ngay_het_han",), "quyet_dinh": ("han_quyet", "ngay_quyet", "ngay_xem_lai"),
+        "cong_no": ("ngay_den_han", "ngay_hen_tra"), "phat_sinh": ("ngay_gui",), "viec_sap_toi": ("ngay_nop",), "nhan_su_chu_chot": ("han",), "chi_tieu_phong": ("ngay_chot",)}
 CHON = {("cong_trinh", "loai"): ("Nhận thầu", "Đầu tư"), ("cong_trinh", "an_toan_chat_luong"): ("Tốt", "Cần xử lý", "Nghiêm trọng"),
         ("cong_trinh", "phap_ly"): ("Đủ", "Đang chờ", "Thiếu"), ("cong_trinh", "nguon_luc"): ("Đủ", "Căng", "Thiếu"),
-        ("thu_chi", "thu_chi"): ("Thu", "Chi"), ("thu_chi", "chac_chan"): ("Có", "Không"), ("thu_chi", "da_xong"): ("Có", "Không")}
+        ("thu_chi", "thu_chi"): ("Thu", "Chi"), ("thu_chi", "chac_chan"): ("Có", "Không"), ("thu_chi", "da_xong"): ("Có", "Không"),
+        **{(t, chuan_hoa(c)): lc for t, (_, cot) in TRANG_THEM.items() for c, _, lc in cot if lc}}
 DON_VI = {"dong": 1, "vnd": 1, "nghin_dong": 1e3, "trieu_dong": 1e6, "trieu": 1e6, "ty_dong": 1e9, "ty": 1e9}
 CUA_GIAM_DOC = ("trang_thai", "ket_qua_ly_do", "ngay_quyet", "ngay_xem_lai", "da_xem_lai")
-MA = {"viec_giao": "V", "han": "H", "quyet_dinh": "Q"}
+MA = {"viec_giao": "V", "han": "H", "quyet_dinh": "Q", "phat_sinh": "P"}
 NGUON, CHO = "Nguồn số liệu", "Cần xác nhận"
 
 
@@ -51,11 +62,33 @@ def giong(a, b):
     return chuan_hoa(a) == chuan_hoa(b)
 
 
+def them_trang(wb):
+    """Sổ bản cũ chưa có các trang theo dõi thêm: thêm trang trống có sẵn tiêu đề và danh sách chọn."""
+    co, moi = {chuan_hoa(w.title) for w in wb}, []
+    for t, (ten, cot) in TRANG_THEM.items():
+        if t in co:
+            continue
+        w = wb.create_sheet(ten)
+        hang_tieu_de(w, 1, [c for c, _, _ in cot], [r for _, r, _ in cot])
+        w.freeze_panes = "A2"
+        for j, (_, _, lc) in enumerate(cot, 1):
+            if lc:
+                x = DataValidation(type="list", formula1='"' + ",".join(lc) + '"', allow_blank=True)
+                w.add_data_validation(x)
+                x.add(f"{get_column_letter(j)}2:{get_column_letter(j)}200")
+        moi.append(ten)
+    return moi
+
+
 class So:
     """Sổ đang mở: tìm dòng theo khóa, ghi ô, nhớ nguồn và ngày chốt từng ô."""
 
     def __init__(self, f):
         self.wb = load_workbook(f)
+        self.trang_moi = them_trang(self.wb)
+        self.ket_luan_cu = [[str(x or "") for x in r[1:4]] for r in self.wb[KET_LUAN].iter_rows(min_row=2, values_only=True) if any(r)] if KET_LUAN in self.wb.sheetnames else []
+        if KET_LUAN in self.wb.sheetnames:  # kết luận của kỳ trước không được lẫn vào số của kỳ này
+            del self.wb[KET_LUAN]
         self.ws = {chuan_hoa(w.title): w for w in self.wb}
         thieu = [t for t in KHOA if t not in self.ws]
         if thieu:
@@ -160,10 +193,10 @@ def doi(t, d, so_, r):
                 tru = r.so({"_hang": 0, "tru": d["tru"]}, "tru", "")
                 v = None if tru is None else v - tru
             v = None if v is None else round(v * dv / so_.dv, 6)
-        elif t == "cong_trinh" and x in PCT:
+        elif t == "cong_trinh" and x in PCT or t == "viec_sap_toi" and x == "kha_nang":
             v = r.so(o, x, "", True)
         elif x in SO.get(t, ()):
-            v = r.so(o, x, "")
+            v = r.so(o, x, "Cài đặt" if t == "chi_tieu_phong" else "")  # lợi nhuận có thể âm
         elif x in NGAY.get(t, ()):
             v = r.ngay(o, x, "")
         elif t == "cai_dat" and x == "gia_tri" and chuan_hoa(d["du_lieu"].get("Mục")) != "don_vi_tien":
@@ -243,7 +276,7 @@ def gop(so_, goc, nay):
                 giu(f"cùng công trình, cùng số tiền với khoản '{so_.lay(t, trung[0], 'noi_dung')}' đã có, dễ tính hai lần; là một thì dùng đúng tên cũ", ten)
                 continue
         if h is None and not ok:
-            gan = [so_.lay(t, i, KHOA[t][0] if t == "cong_trinh" else KHOA[t][-1] if t == "cai_dat" else "can_quyet" if t == "quyet_dinh" else "noi_dung")
+            gan = [so_.lay(t, i, NHAN.get(t, "noi_dung"))
                    for i in so_.dong(t) if difflib.SequenceMatcher(None, "|".join(so_.khoa(t, i)), "|".join(khoa)).ratio() >= 0.8
                    or t == "cong_trinh" and (khoa[0] in so_.khoa(t, i)[0] or so_.khoa(t, i)[0] in khoa[0])]
             so_khac = [i for i in gan if [x for x in chuan_hoa(i).split("_") if x.isdigit()] != [x for x in "_".join(khoa).split("_") if x.isdigit()]]
@@ -251,7 +284,7 @@ def gop(so_, goc, nay):
                 nguy = "NGUY HIỂM, dòng này báo an toàn nghiêm trọng, xử lý ngay; " if chuan_hoa(v.get("an_toan_chat_luong")) == "nghiem_trong" else ""
                 giu(f"{nguy}tên gần giống '{gan[0]}' đã có trong sổ, cùng một hay khác nhau?", ten)
                 continue
-        if t in ("viec_giao", "han", "quyet_dinh", "thu_chi") and v.get("cong_trinh"):
+        if t not in ("cong_trinh", "cai_dat") and v.get("cong_trinh"):
             ds = [so_.khoa("cong_trinh", i)[0] for i in so_.dong("cong_trinh")]
             if ds and khoa_ten(v["cong_trinh"]) not in ds:
                 chu_y.append(f"{ten}: công trình '{v['cong_trinh']}' chưa có ở trang Công trình")
@@ -383,6 +416,12 @@ def main():
             doi_lai.setdefault(x, []).append((ct, (m - cu) * (1 if ct == "Giá hợp đồng" else -1)))
     for x, ds in doi_lai.items():
         print(f"LÃI DỰ BÁO {x} đổi {sum(v for _, v in ds):+,.10g} so với kỳ trước, gồm: " + "; ".join(f"do {ct} {v:+,.10g}" for ct, v in ds))
+    if so_.trang_moi:
+        print("Sổ bản cũ, đã thêm trang trống:", "; ".join(so_.trang_moi))
+    if so_.ket_luan_cu:
+        print("KẾT LUẬN KỲ TRƯỚC, đối chiếu xem đã làm chưa:")
+        for nhom, kl, dx in so_.ket_luan_cu:
+            print(f" - [{nhom}] {kl} Đề xuất: {dx}")
     if thieu:
         print("CHƯA NỘP:", ", ".join(thieu))
     for nd, ds in (("CẦN XÁC NHẬN (chưa ghi vào sổ)", [f"{t} | {x or 'chưa rõ dòng'}: {ly} [{ng}]" for t, x, ly, ng in cho]), ("CHÚ Ý", chu_y),
